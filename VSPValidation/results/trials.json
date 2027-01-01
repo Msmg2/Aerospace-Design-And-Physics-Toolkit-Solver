@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-23",
+ "openvsp": "OpenVSP 3.57.1",
+ "aircraft": "Wing, horizontal tail and fin of the lift + cruise template; wing dihedral 4 deg, tail lowered to z = -0.25 m, symmetric thin airfoils, tail efficiency 1, no fuselage, propellers or rotors; angle of attack 2 deg, CG at x = 1.05 m",
+ "derivatives": {
+  "CL_alpha": {
+   "adapts": 5.058400682185493,
+   "vsp": 5.1078374,
+   "vsp_other_size": 5.1076688
+  },
+  "Cm_alpha": {
+   "adapts": -0.5012408744274957,
+   "vsp": -0.4451571,
+   "vsp_other_size": -0.4435168
+  },
+  "CL_q": {
+   "adapts": 1.5399302325219686,
+   "vsp": 6.6984057,
+   "vsp_other_size": 6.6978682
+  },
+  "Cm_q": {
+   "adapts": -2.9249648306655174,
+   "vsp": -3.8550248,
+   "vsp_other_size": -3.8350405
+  },
+  "CY_beta": {
+   "adapts": -0.1204028294017051,
+   "vsp": -0.0840824,
+   "vsp_other_size": -0.0838141
+  },
+  "Cl_beta": {
+   "adapts": -0.06265988915597288,
+   "vsp": -0.0646531,
+   "vsp_other_size": -0.0646833
+  },
+  "Cn_beta": {
+   "adapts": 0.025817408626530598,
+   "vsp": 0.0157445,
+   "vsp_other_size": 0.0156007
+  },
+  "CY_p": {
+   "adapts": -0.01234205357015845,
+   "vsp": -0.1295179,
+   "vsp_other_size": -0.1289512
+  },
+  "Cl_p": {
+   "adapts": -0.6723726955940188,
+   "vsp": -0.5192572,
+   "vsp_other_size": -0.5192215
+  },
+  "Cn_p": {
+   "adapts": -0.019403423406728806,
+   "vsp": -0.0308334,
+   "vsp_other_size": -0.030826
+  },
+  "CY_r": {
+   "adapts": 0.06243320245304729,
+   "vsp": 0.052495,
+   "vsp_other_size": 0.0524465
+  },
+  "Cl_r": {
+   "adapts": 0.043864317470226954,
+   "vsp": 0.0304532,
+   "vsp_other_size": 0.0304539
+  },
+  "Cn_r": {
+   "adapts": -0.01751475672752016,
+   "vsp": -0.0129028,
+   "vsp_other_size": -0.0129067
+  },
+  "Cl_da": {
+   "adapts": 0.26767790458969815,
+   "vsp": 0.2608895,
+   "vsp_other_size": 0.2608884
+  },
+  "Cn_da": {
+   "adapts": -0.012449159207947627,
+   "vsp": 0.0032022,
+   "vsp_other_size": 0.0032027
+  },
+  "CL_de": {
+   "adapts": 0.2184908926491924,
+   "vsp": 0.3083877,
+   "vsp_other_size": 0.308004
+  },
+  "Cm_de": {
+   "adapts": -0.41742085992915035,
+   "vsp": -0.5523792,
+   "vsp_other_size": -0.8372559
+  },
+  "CY_dr": {
+   "adapts": 0.07415325772317047,
+   "vsp": 0.0626697,
+   "vsp_other_size": 0.0626836
+  },
+  "Cl_dr": {
+   "adapts": 0.0020490314321093043,
+   "vsp": 0.0019364,
+   "vsp_other_size": 0.0019399
+  },
+  "Cn_dr": {
+   "adapts": -0.016870646075408415,
+   "vsp": -0.0157039,
+   "vsp_other_size": -0.0157052
+  },
+  "x_np": {
+   "adapts": 1.1116564837804526,
+   "vsp": 1.104227769683432,
+   "vsp_other_size": 1.104029736429457
+  },
+  "downwash": {
+   "adapts": 0.4157562299756873,
+   "vsp": 0.2967223543882874,
+   "vsp_other_size": 0.2962879291765155
+  },
+  "tau": {
+   "adapts": 0.5499999999999999,
+   "vsp": 0.6737966661915068,
+   "vsp_other_size": 0.6736498592334819
+  },
+  "a_fin": {
+   "adapts": 2.6964820990243807,
+   "vsp": 1.6998640000000003,
+   "vsp_other_size": 1.700782
+  }
+ },
+ "symmetry_zero": [
+  -0.0001999,
+  -5.8e-06,
+  3.7e-06
+ ],
+ "adding_up": {
+  "CL_alpha": {
+   "adapts": 5.1007,
+   "vsp": 5.102
+  },
+  "Cm_alpha": {
+   "adapts": -0.476,
+   "vsp": -0.4468
+  }
+ },
+ "stage2": [
+  {
+   "name": "Air density at 3000 m",
+   "unit": "kg/m^3",
+   "adapts": 0.90912,
+   "vsp": 0.90910585
+  },
+  {
+   "name": "Skin friction coefficient, Re 1.0e6",
+   "unit": "",
+   "adapts": 0.004466,
+   "vsp": 0.004469144
+  },
+  {
+   "name": "Wetted area of the base wing, t/c 0.12",
+   "unit": "m^2",
+   "adapts": 6.1182,
+   "vsp": 6.14486332
+  },
+  {
+   "name": "Friction drag coefficient of that wing, form factor 1",
+   "unit": "",
+   "adapts": 0.009107,
+   "vsp": 0.009154093
+  }
+ ],
+ "avl": {
+  "what": "Rectangular wing of AR 10 at 1 deg, 20 x 30 equal panels on a side; the AVL result that OpenVSP ships in airfoil/Hershey_AR10_AVL.dat",
+  "CLa": {
+   "adapts": 4.909,
+   "avl": 4.9086
+  },
+  "e": {
+   "adapts": 0.9834,
+   "avl": 0.9834
+  },
+  "worst_strip": 0.0002
+ },
+ "mac": 0.6222222
+}

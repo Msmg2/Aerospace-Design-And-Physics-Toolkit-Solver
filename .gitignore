@@ -218,3 +218,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ADAPTS: kept on the owner's computer only
+# Frozen old copies of the code (the git history does this job from v1.0 on)
+/Legacy/
+# Editor settings
+.vscode/
+.vscode.txt

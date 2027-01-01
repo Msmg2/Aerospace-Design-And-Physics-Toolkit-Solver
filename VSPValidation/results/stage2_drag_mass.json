@@ -1,0 +1,10710 @@
+{
+ "stage": 2,
+ "title": "Drag, geometry, atmosphere and mass",
+ "date": "2026-12-24",
+ "openvsp": "OpenVSP 3.57.1",
+ "settings": {
+  "measured": 0.002,
+  "limit": 0.01,
+  "meshes": [
+   [
+    81,
+    12
+   ],
+   [
+    161,
+    24
+   ]
+  ],
+  "skin": 1.6,
+  "runs": 107
+ },
+ "items": [
+  {
+   "group": "atmosphere",
+   "case": "0 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 288.15,
+   "vsp": 288.15,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 0.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "0 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 101325.0,
+   "vsp": 101325.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 0.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "0 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 1.225000018124288,
+   "vsp": 1.224978126207,
+   "diff": 1.787127200029165e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 0.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "0 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 340.293988026089,
+   "vsp": 340.29702875627373,
+   "diff": -8.935517879376471e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 0.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "0 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 1.4607185727372237e-05,
+   "vsp": 1.460744677636569e-05,
+   "diff": -1.7870952908480787e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 0.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "1000 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 281.65,
+   "vsp": 281.65,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 1000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "1000 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 89874.56291621955,
+   "vsp": 89874.57050221058,
+   "diff": -8.440642315255215e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 1000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "1000 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 1.1116425003060326,
+   "vsp": 1.111622728023,
+   "diff": 1.778686467466438e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 1000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "1000 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 336.43397148578794,
+   "vsp": 336.43697772415595,
+   "diff": -8.935517101455078e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 1000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "1000 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 1.5813046818747436e-05,
+   "vsp": 1.5813328083266215e-05,
+   "diff": -1.778654798650343e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 1000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "3000 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 268.65,
+   "vsp": 268.65,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 3000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "3000 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 70108.52649606044,
+   "vsp": 70108.54467002592,
+   "diff": -2.592261123873511e-07,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 3000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "3000 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 0.90912186121629,
+   "vsp": 0.909105850006,
+   "diff": 1.7612041865025864e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 3000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "3000 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 328.577928254014,
+   "vsp": 328.58086429362504,
+   "diff": -8.935516124291041e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 3000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "3000 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 1.86302717257276e-05,
+   "vsp": 1.8630599842847142e-05,
+   "diff": -1.761173136177589e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 3000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "6000 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 249.14999999999998,
+   "vsp": 249.15,
+   "diff": -1.1407469167330527e-16,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 6000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "6000 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 47181.00218522916,
+   "vsp": 47181.027568364654,
+   "diff": -5.379945457154367e-07,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 6000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "6000 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 0.6596967989314693,
+   "vsp": 0.659685364428,
+   "diff": 1.7333268381985813e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 6000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "6000 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 316.42836722503245,
+   "vsp": 316.43119470080666,
+   "diff": -8.935515276502681e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 6000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "6000 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 2.4173814846394393e-05,
+   "vsp": 2.4174233857608726e-05,
+   "diff": -1.733296768786642e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 6000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "11000 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 216.64999999999998,
+   "vsp": 216.65,
+   "diff": -1.3118721177200095e-16,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 11000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "11000 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 22632.040095007793,
+   "vsp": 22632.06397346292,
+   "diff": -1.0550719171555489e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 11000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "11000 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 0.3639176481016034,
+   "vsp": 0.363911528499,
+   "diff": 1.681618229744967e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 11000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "11000 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 295.0694935090715,
+   "vsp": 295.072130131237,
+   "diff": -8.935517442158564e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 11000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "11000 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 3.906414231508857e-05,
+   "vsp": 3.9064799224796374e-05,
+   "diff": -1.6815898733351328e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 11000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "15000 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 216.65,
+   "vsp": 216.65,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 15000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "15000 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 12044.563400397115,
+   "vsp": 12044.570862423201,
+   "diff": -6.195344085678208e-07,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 15000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "15000 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 0.19367362229311477,
+   "vsp": 0.193670281146,
+   "diff": 1.7251728530635346e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 15000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "15000 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 295.0694935090715,
+   "vsp": 295.072130131237,
+   "diff": -8.935517442158564e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 15000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "15000 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 7.340251412708125e-05,
+   "vsp": 7.340378044720175e-05,
+   "diff": -1.72514291877747e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 15000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "20000 m",
+   "quantity": "Temperature",
+   "unit": "K",
+   "adapts": 216.65,
+   "vsp": 216.65,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 20000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "20000 m",
+   "quantity": "Pressure",
+   "unit": "Pa",
+   "adapts": 5474.882239463062,
+   "vsp": 5474.888669677775,
+   "diff": -1.174492323209604e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 20000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "20000 m",
+   "quantity": "Density",
+   "unit": "kg/m^3",
+   "adapts": 0.08803476221563096,
+   "vsp": 0.088033292345,
+   "diff": 1.669675859900565e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 20000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "20000 m",
+   "quantity": "Speed of sound",
+   "unit": "m/s",
+   "adapts": 295.0694935090715,
+   "vsp": 295.072130131237,
+   "diff": -8.935517442158564e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 20000.0
+  },
+  {
+   "group": "atmosphere",
+   "case": "20000 m",
+   "quantity": "Kinematic viscosity",
+   "unit": "m^2/s",
+   "adapts": 0.00016148315095794306,
+   "vsp": 0.0001614858472031927,
+   "diff": -1.6696480195220556e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "h": 20000.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.007155974519135878,
+   "vsp": 0.007155974519,
+   "diff": 1.8988089941806755e-11,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.0,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.3",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.007096329831766227,
+   "vsp": 0.007096604024,
+   "diff": -3.863710485263663e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.3,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.5",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.006993344851899142,
+   "vsp": 0.006994769099,
+   "diff": -0.0002036160280203517,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.5,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.005656480823849977,
+   "vsp": 0.005656480824,
+   "diff": -2.6522360400238178e-11,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 300000.0,
+   "M": 0.0,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.3",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.0056093343409427555,
+   "vsp": 0.005609551078,
+   "diff": -3.863714836186797e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 300000.0,
+   "M": 0.3,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.5",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.005527929276935751,
+   "vsp": 0.005529055082,
+   "diff": -0.00020361617809056044,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 300000.0,
+   "M": 0.5,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.004470758085611552,
+   "vsp": 0.004470758086,
+   "diff": -8.688637293404798e-11,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.0,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.3",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.004433494542035681,
+   "vsp": 0.004433665846,
+   "diff": -3.863709405925121e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.3,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.5",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.004369153769132409,
+   "vsp": 0.00437004358,
+   "diff": -0.00020361601693467138,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.5,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.003003713133159046,
+   "vsp": 0.003003713133,
+   "diff": 5.2949781303429344e-11,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 10000000.0,
+   "M": 0.0,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.3",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.0029786773354076286,
+   "vsp": 0.002978792427,
+   "diff": -3.863699643125843e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 10000000.0,
+   "M": 0.3,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Turbulent, Mach 0.5",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.0029354494933132103,
+   "vsp": 0.00293604732,
+   "diff": -0.00020361616201387394,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 10000000.0,
+   "M": 0.5,
+   "lam": 0.0
+  },
+  {
+   "group": "friction",
+   "case": "Laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.004199504732703608,
+   "vsp": 0.004200263679,
+   "diff": -0.00018069015528413362,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.0,
+   "lam": 1.0
+  },
+  {
+   "group": "friction",
+   "case": "Laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.0024245851878895355,
+   "vsp": 0.002425023366,
+   "diff": -0.00018069026328073972,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 300000.0,
+   "M": 0.0,
+   "lam": 1.0
+  },
+  {
+   "group": "friction",
+   "case": "Laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.001328,
+   "vsp": 0.00132824,
+   "diff": -0.00018069023670427977,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.0,
+   "lam": 1.0
+  },
+  {
+   "group": "mixed",
+   "case": "10 % laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.006860327540492652,
+   "vsp": 0.007155974519,
+   "diff": -0.04131470531684661,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.0,
+   "lam": 0.1
+  },
+  {
+   "group": "mixed",
+   "case": "30 % laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.006269033583206196,
+   "vsp": 0.00660188572,
+   "diff": -0.05041773682713846,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.0,
+   "lam": 0.3
+  },
+  {
+   "group": "mixed",
+   "case": "50 % laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.0056777396259197425,
+   "vsp": 0.005926345837,
+   "diff": -0.041949325590844286,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "Re": 100000.0,
+   "M": 0.0,
+   "lam": 0.5
+  },
+  {
+   "group": "mixed",
+   "case": "10 % laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.004156482277050396,
+   "vsp": 0.004175187002,
+   "diff": -0.0044799729786101404,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.0,
+   "lam": 0.1
+  },
+  {
+   "group": "mixed",
+   "case": "30 % laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.003527930659928086,
+   "vsp": 0.003501320848,
+   "diff": 0.007599935305353622,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.0,
+   "lam": 0.3
+  },
+  {
+   "group": "mixed",
+   "case": "50 % laminar",
+   "quantity": "Friction coefficient",
+   "unit": "",
+   "adapts": 0.002899379042805776,
+   "vsp": 0.002857106979,
+   "diff": 0.014795408123139824,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "Re": 1000000.0,
+   "M": 0.0,
+   "lam": 0.5
+  },
+  {
+   "group": "planform",
+   "case": "Base wing",
+   "quantity": "Area",
+   "unit": "m^2",
+   "adapts": 3.0000000000000004,
+   "vsp": 3.0,
+   "diff": 1.4802973661668753e-16,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Base wing",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Base wing",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.6222222222222222,
+   "vsp": 0.622222222222,
+   "diff": 3.572142581732717e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Rectangular, AR 2.5",
+   "quantity": "Area",
+   "unit": "m^2",
+   "adapts": 10.0,
+   "vsp": 10.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Rectangular, AR 2.5",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Rectangular, AR 2.5",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 2.0,
+   "vsp": 2.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Rectangular, AR 12",
+   "quantity": "Area",
+   "unit": "m^2",
+   "adapts": 2.0833333333333335,
+   "vsp": 2.083333333335,
+   "diff": -8.000000661916567e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Rectangular, AR 12",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Rectangular, AR 12",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.4166666666666667,
+   "vsp": 0.416666666667,
+   "diff": -7.998934847812929e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Taper 0.3",
+   "quantity": "Area",
+   "unit": "m^2",
+   "adapts": 3.0,
+   "vsp": 3.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Taper 0.3",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Taper 0.3",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.6579881656804732,
+   "vsp": 0.657988165681,
+   "diff": -8.006235562601831e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Sweep 45 deg",
+   "quantity": "Area",
+   "unit": "m^2",
+   "adapts": 3.0000000000000004,
+   "vsp": 3.0,
+   "diff": 1.4802973661668753e-16,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Sweep 45 deg",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Sweep 45 deg",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.6222222222222222,
+   "vsp": 0.622222222222,
+   "diff": 3.572142581732717e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Dihedral 5 deg",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.000000000003,
+   "diff": -6.000533403490446e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Dihedral 5 deg",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.6222222222222222,
+   "vsp": 0.622222222222,
+   "diff": 3.572142581732717e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Dihedral 10 deg",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 4.999999999991,
+   "diff": 1.7999823853675138e-12,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Dihedral 10 deg",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.6222222222222222,
+   "vsp": 0.622222222222,
+   "diff": 3.572142581732717e-13,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Two sections",
+   "quantity": "Area",
+   "unit": "m^2",
+   "adapts": 2.9749999999999996,
+   "vsp": 2.975,
+   "diff": -1.492736839832143e-16,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Two sections",
+   "quantity": "Span",
+   "unit": "m",
+   "adapts": 5.0,
+   "vsp": 5.0,
+   "diff": 0.0,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "planform",
+   "case": "Two sections",
+   "quantity": "Mean aerodynamic chord",
+   "unit": "m",
+   "adapts": 0.6176470588235293,
+   "vsp": 0.617647048044,
+   "diff": 1.7452571682095578e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 6 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.024600000000001,
+   "vsp": 6.036879750672,
+   "diff": -0.002034122125860099,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.06
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 9 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.0714000000000015,
+   "vsp": 6.073757354272,
+   "diff": -0.00038812124595993163,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.09
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 12 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.119122050499,
+   "diff": -0.0001506834626581574,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.12
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 15 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.165000000000003,
+   "vsp": 6.171820942569,
+   "diff": -0.001105175058134164,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.15
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 18 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.211800000000003,
+   "vsp": 6.230985997797,
+   "diff": -0.0030791270922098965,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.18
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 21 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.258600000000003,
+   "vsp": 6.295953281007,
+   "diff": -0.005932903142671084,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.21
+  },
+  {
+   "group": "wetted",
+   "case": "Base wing, 24 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.305400000000001,
+   "vsp": 6.366196647901,
+   "diff": -0.009549916734200262,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.24
+  },
+  {
+   "group": "wetted",
+   "case": "Sweep 30 deg, 12 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.147659410398,
+   "diff": -0.004791971778425227,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "wetted",
+   "case": "Dihedral 5 deg, 12 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.142491533514,
+   "diff": -0.003954671061646633,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "wetted",
+   "case": "Dihedral 10 deg, 12 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.213501023866,
+   "diff": -0.015337733670590365,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "wetted",
+   "case": "Two sections, 12 % thick",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.067214999999999,
+   "vsp": 6.077246517134,
+   "diff": -0.0016506681283569014,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Fuselage of the template",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 1.9091070435274808,
+   "vsp": 1.908893115176,
+   "diff": 0.00011206931901008747,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Fuselage of the template",
+   "quantity": "Centroid",
+   "unit": "m",
+   "adapts": 1.1508182661244937,
+   "vsp": 1.150902596918,
+   "diff": -3.3732317402535016e-05,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "The same, pointed tail",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 1.8256251500249316,
+   "vsp": 1.825418066127,
+   "diff": 0.00011344464140805307,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "The same, pointed tail",
+   "quantity": "Centroid",
+   "unit": "m",
+   "adapts": 1.1024978632540596,
+   "vsp": 1.102900143975,
+   "diff": -0.00016091228837611382,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Conical nose",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 1.4673022570115382,
+   "vsp": 1.467332804438,
+   "diff": -2.0818335397069733e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Conical nose",
+   "quantity": "Centroid",
+   "unit": "m",
+   "adapts": 1.023668585078961,
+   "vsp": 1.023652707979,
+   "diff": 7.938549980490706e-06,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Pod",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 0.22742508220664084,
+   "vsp": 0.227406640418,
+   "diff": 8.109608675875441e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Pod",
+   "quantity": "Centroid",
+   "unit": "m",
+   "adapts": 0.39166827022875506,
+   "vsp": 0.391689369117,
+   "diff": -2.6373610306149042e-05,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Short body, L/D 3",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 0.6475829691726294,
+   "vsp": 0.647404404266,
+   "diff": 0.0002758166386461709,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "bodies",
+   "case": "Short body, L/D 3",
+   "quantity": "Centroid",
+   "unit": "m",
+   "adapts": 0.43388749913152747,
+   "vsp": 0.433946381984,
+   "diff": -6.54253916361326e-05,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Base wing, 20 m/s, 500 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 818987.0176333479,
+   "vsp": 818972.4159210462,
+   "diff": 1.7829309043700954e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Base wing, 20 m/s, 500 m",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.011927220292660617,
+   "vsp": 0.011929066882,
+   "diff": -0.00015479746719913165,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.2603298701820724
+  },
+  {
+   "group": "drag",
+   "case": "Sweep 30 deg, 20 m/s, 500 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 818987.0176333479,
+   "vsp": 818972.4159210462,
+   "diff": 1.7829309043700954e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Sweep 30 deg, 20 m/s, 500 m",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.011525498387534899,
+   "vsp": 0.011581041837,
+   "diff": -0.004796066731029995,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.217880573186364
+  },
+  {
+   "group": "drag",
+   "case": "Two sections, 20 m/s, 500 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 812965.0542683968,
+   "vsp": 812950.5457333121,
+   "diff": 1.78467622179608e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Two sections, 20 m/s, 500 m",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.011875924027526026,
+   "vsp": 0.011895608656,
+   "diff": -0.001654781108156626,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.2531553351538685
+  },
+  {
+   "group": "drag",
+   "case": "Fuselage of the template, 20 m/s, 500 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 3290572.8387054163,
+   "vsp": 3290751.079603267,
+   "diff": -5.416419946053406e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Fuselage of the template, 20 m/s, 500 m",
+   "quantity": "Drag area",
+   "unit": "m^2",
+   "adapts": 0.0077512992755828765,
+   "vsp": 0.007750364222,
+   "diff": 0.0001206464052647076,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.1245133333333333
+  },
+  {
+   "group": "drag",
+   "case": "Pod, 20 m/s, 500 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 1052983.3083857333,
+   "vsp": 1053478.552132966,
+   "diff": -0.0004701033032234024,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Pod, 20 m/s, 500 m",
+   "quantity": "Drag area",
+   "unit": "m^2",
+   "adapts": 0.001144801776896288,
+   "vsp": 0.001144609651,
+   "diff": 0.00016785276632964248,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.1371875
+  },
+  {
+   "group": "drag",
+   "case": "Base wing, 170 m/s, 0 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 7241489.206203628,
+   "vsp": 7241359.793891041,
+   "diff": 1.7871272284647146e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Base wing, 170 m/s, 0 m",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.007949558982544591,
+   "vsp": 0.007952397844,
+   "diff": -0.00035698181996143884,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.2603298701820724
+  },
+  {
+   "group": "drag",
+   "case": "Sweep 30 deg, 170 m/s, 0 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 7241489.206203628,
+   "vsp": 7241359.793891041,
+   "diff": 1.7871272284647146e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Sweep 30 deg, 170 m/s, 0 m",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.007681809087680806,
+   "vsp": 0.00772039029,
+   "diff": -0.004997312424628028,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.217880573186364
+  },
+  {
+   "group": "drag",
+   "case": "Two sections, 170 m/s, 0 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 7188242.962040367,
+   "vsp": 7188114.375835723,
+   "diff": 1.7888725459854867e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Two sections, 170 m/s, 0 m",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.007913841755026824,
+   "vsp": 0.007928562409,
+   "diff": -0.001856661171824423,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.2531553351538685
+  },
+  {
+   "group": "drag",
+   "case": "Fuselage of the template, 170 m/s, 0 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 29095269.132068153,
+   "vsp": 29096843.918415852,
+   "diff": -5.4122239240583515e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Fuselage of the template, 170 m/s, 0 m",
+   "quantity": "Drag area",
+   "unit": "m^2",
+   "adapts": 0.005340713046426005,
+   "vsp": 0.005341157644,
+   "diff": -8.323992730200593e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.1245133333333333
+  },
+  {
+   "group": "drag",
+   "case": "Pod, 170 m/s, 0 m",
+   "quantity": "Reynolds number",
+   "unit": "",
+   "adapts": 9310486.12226181,
+   "vsp": 9314864.680225873,
+   "diff": -0.00047006136045746685,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "drag",
+   "case": "Pod, 170 m/s, 0 m",
+   "quantity": "Drag area",
+   "unit": "m^2",
+   "adapts": 0.0007679617357167054,
+   "vsp": 0.000767997635,
+   "diff": -4.674400240132213e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "FF": 1.1371875
+  },
+  {
+   "group": "skin",
+   "case": "Base wing",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.894251918616056,
+   "vsp": 4.8952976403984,
+   "diff": -0.00021361761003349668,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Base wing",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.3111111166666514,
+   "vsp": 0.306749295991,
+   "diff": 0.007010068943011242,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Base wing",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748812241044e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Sweep 30 deg",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.894251918616056,
+   "vsp": 4.918127528318401,
+   "diff": -0.004854613786419735,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Sweep 30 deg",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.9526113756724446,
+   "vsp": 0.947093139159,
+   "diff": 0.00886859439660744,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Sweep 30 deg",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748812241044e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 5 deg",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.894251918616056,
+   "vsp": 4.9139932268112005,
+   "diff": -0.004017365772389418,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 5 deg",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.3111111166666514,
+   "vsp": 0.306749199512,
+   "diff": 0.007010223998546886,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 5 deg",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111112047692,
+   "diff": -4.024101488475651e-07,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 5 deg",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.09720962006431054,
+   "vsp": 0.097170122329,
+   "diff": 6.347850317764414e-05,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 10 deg",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.894251918616056,
+   "vsp": 4.9708008190928,
+   "diff": -0.01539971189002805,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 10 deg",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.3111111166666514,
+   "vsp": 0.306748913001,
+   "diff": 0.007010684462654087,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 10 deg",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111114828991,
+   "diff": -1.514929748847038e-06,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Dihedral 10 deg",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.19591885520891392,
+   "vsp": 0.195839740518,
+   "diff": 0.00012714861039738495,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Two sections",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.853466485960963,
+   "vsp": 4.8617972137072005,
+   "diff": -0.0017135078614036075,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Two sections",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.47340269516554073,
+   "vsp": 0.46886352912,
+   "diff": 0.007349125978494502,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Two sections",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1176470367646725,
+   "vsp": 1.118524713563,
+   "diff": -0.00035107071933104805,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Fuselage of the template",
+   "quantity": "Mass",
+   "unit": "kg",
+   "adapts": 3.0546103825215187,
+   "vsp": 3.0542289842816004,
+   "diff": 0.00012487545690947945,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Fuselage of the template",
+   "quantity": "CG along the axis",
+   "unit": "m",
+   "adapts": 1.1508094339578805,
+   "vsp": 1.150902596918,
+   "diff": -3.7265184047807766e-05,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "The same, pointed tail",
+   "quantity": "Mass",
+   "unit": "kg",
+   "adapts": 2.921042799529432,
+   "vsp": 2.9206689058032005,
+   "diff": 0.00012801647098324535,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "The same, pointed tail",
+   "quantity": "CG along the axis",
+   "unit": "m",
+   "adapts": 1.1024905204776319,
+   "vsp": 1.102900143975,
+   "diff": -0.0001638493989472245,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Conical nose",
+   "quantity": "Mass",
+   "unit": "kg",
+   "adapts": 2.347780177725976,
+   "vsp": 2.3477324871008003,
+   "diff": 2.0313483515541184e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Conical nose",
+   "quantity": "CG along the axis",
+   "unit": "m",
+   "adapts": 1.0236612301698937,
+   "vsp": 1.023652707979,
+   "diff": 4.261095446822516e-06,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Pod",
+   "quantity": "Mass",
+   "unit": "kg",
+   "adapts": 0.363886363247363,
+   "vsp": 0.3638506246688,
+   "diff": 9.822321617700727e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Pod",
+   "quantity": "CG along the axis",
+   "unit": "m",
+   "adapts": 0.3916642934520993,
+   "vsp": 0.391689369117,
+   "diff": -3.1344581125844484e-05,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Short body, L/D 3",
+   "quantity": "Mass",
+   "unit": "kg",
+   "adapts": 1.0361119070623082,
+   "vsp": 1.0358470468256,
+   "diff": 0.00025569434939241956,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "skin",
+   "case": "Short body, L/D 3",
+   "quantity": "CG along the axis",
+   "unit": "m",
+   "adapts": 0.43388361333461883,
+   "vsp": 0.433946381984,
+   "diff": -6.974294375683421e-05,
+   "how": "part of the length",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Base wing",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7361111657369102,
+   "diff": -3.146445935917203e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Base wing",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.03654336597884943,
+   "diff": -4.271700302816363e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Base wing",
+   "quantity": "Yaw",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7726544224642078,
+   "diff": -5.72455365910632e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Sweep 30 deg",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7361111657367703,
+   "diff": -3.146437878363087e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Sweep 30 deg",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.15739370267819752,
+   "vsp": 0.1573939932065059,
+   "diff": -1.8458665573214229e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Sweep 30 deg",
+   "quantity": "Yaw",
+   "unit": "m^2",
+   "adapts": 1.8935048137893098,
+   "vsp": 1.8935050496918973,
+   "diff": -1.245851377595716e-07,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Dihedral 10 deg",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 1.751704693427273,
+   "vsp": 1.7517047502430405,
+   "diff": -3.243455691732821e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Dihedral 10 deg",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.05213679219270406,
+   "vsp": 0.05213694950143888,
+   "diff": -3.0172216886562972e-06,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Dihedral 10 deg",
+   "quantity": "Yaw",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7726544234454988,
+   "diff": -5.7799108104644933e-08,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Base wing",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.736885752078124,
+   "diff": -0.0004459941974227393,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Base wing",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.03821326221708808,
+   "diff": -0.0437034747533111,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Base wing",
+   "quantity": "Yaw",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.773549732361227,
+   "diff": -0.0005048696166984504,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Sweep 30 deg",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7368832729911712,
+   "diff": -0.0004445675147360149,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Sweep 30 deg",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.15739370267819752,
+   "vsp": 0.16009172169258576,
+   "diff": -0.01685295770364114,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Sweep 30 deg",
+   "quantity": "Yaw",
+   "unit": "m^2",
+   "adapts": 1.8935048137893098,
+   "vsp": 1.895430670923593,
+   "diff": -0.0010160525329817856,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Dihedral 10 deg",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 1.751704693427273,
+   "vsp": 1.7525103777987734,
+   "diff": -0.0004597315837366265,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Dihedral 10 deg",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.05213679219270406,
+   "vsp": 0.05382390439199798,
+   "diff": -0.03134503559992097,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "shell",
+   "case": "Dihedral 10 deg",
+   "quantity": "Yaw",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7735636852449883,
+   "diff": -0.0005127327904261349,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Fuselage of the template",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 0.018559757339953353,
+   "vsp": 0.018562039381545437,
+   "diff": -0.0001229413183096711,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Fuselage of the template",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.39672473678454173,
+   "vsp": 0.39614640158584347,
+   "diff": 0.0014599026935069668,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "The same, pointed tail",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 0.01876742600723169,
+   "vsp": 0.01877537869647925,
+   "diff": -0.00042357011148071584,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "The same, pointed tail",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.3592516840542791,
+   "vsp": 0.358357101345566,
+   "diff": 0.00249634430391954,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Conical nose",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 0.01799634413964976,
+   "vsp": 0.01800738836506557,
+   "diff": -0.0006133163339351931,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Conical nose",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.23894050646087195,
+   "vsp": 0.23880879589029588,
+   "diff": 0.0005515314881306591,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Pod",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 0.0022172776976030484,
+   "vsp": 0.0022185028395494016,
+   "diff": -0.0005522381691438557,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Pod",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.046968270352527305,
+   "vsp": 0.04689661385774115,
+   "diff": 0.001527967349700763,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Short body, L/D 3",
+   "quantity": "Roll",
+   "unit": "m^2",
+   "adapts": 0.016067622079925944,
+   "vsp": 0.016063618124897865,
+   "diff": 0.0002492561138436135,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "plate",
+   "case": "Short body, L/D 3",
+   "quantity": "Pitch",
+   "unit": "m^2",
+   "adapts": 0.05683905403238983,
+   "vsp": 0.0567991161212818,
+   "diff": 0.0007031431796006766,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.087000000000002,
+   "vsp": 6.087999345132,
+   "diff": -0.00016415000648725827,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2096102141291338,
+   "vsp": 1.209907920091,
+   "diff": -0.00024605670970703053,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.01138885566023321,
+   "vsp": 0.011390772317,
+   "diff": -0.00016826398715117383,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.869729028664034,
+   "vsp": 4.8703994761056,
+   "diff": -0.00013765758740226841,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.31111111666665137,
+   "vsp": 0.3077998469,
+   "diff": 0.005321683553546827,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666277,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748901058884e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.0,
+   "vsp": 0.0,
+   "diff": 0.0,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Roll inertia",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7366509643909542,
+   "diff": -0.00031085882593145106,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Pitch inertia",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.03776143862798755,
+   "diff": -0.03226118484116029,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0010",
+   "quantity": "Yaw inertia",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7733326964592853,
+   "diff": -0.0003825426965766497,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0010"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.119122050499,
+   "diff": -0.0001506834626581574,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2603298701820724,
+   "vsp": 1.260636488029,
+   "diff": -0.0002432246328257029,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.011927220292660617,
+   "vsp": 0.011929066882,
+   "diff": -0.00015479746719913165,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.894251918616056,
+   "vsp": 4.8952976403984,
+   "diff": -0.00021361761003349668,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.3111111166666514,
+   "vsp": 0.306749295991,
+   "diff": 0.007010068943011242,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748812241044e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.0,
+   "vsp": -0.0,
+   "diff": 0.0,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Roll inertia",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.736885752078124,
+   "diff": -0.0004459941974227393,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Pitch inertia",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.03821326221708808,
+   "diff": -0.0437034747533111,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 0012",
+   "quantity": "Yaw inertia",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.773549732361227,
+   "diff": -0.0005048696166984504,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "0012"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.125592392844,
+   "diff": -0.001206804561895681,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2603298701820724,
+   "vsp": 1.260709968313,
+   "diff": -0.00030149530064894746,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.011927220292660617,
+   "vsp": 0.011941680644,
+   "diff": -0.0012109142565832458,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.899364206680442,
+   "vsp": 4.9004739142752,
+   "diff": -0.00022644903618928848,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.3111111166666514,
+   "vsp": 0.306694668775,
+   "diff": 0.0070978626830111935,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748812241044e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.0,
+   "vsp": 0.008392613612,
+   "diff": -0.013488129019285713,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Roll inertia",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7369023664354113,
+   "diff": -0.00045555544145191236,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Pitch inertia",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.03825980078494885,
+   "diff": -0.044866697504662184,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2412",
+   "quantity": "Yaw inertia",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.773579656571817,
+   "diff": -0.0005217333096565523,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2412"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.1182000000000025,
+   "vsp": 6.155350801394,
+   "diff": -0.006035529508015094,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2603298701820724,
+   "vsp": 1.265575437072,
+   "diff": -0.004144807758013705,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.011927220292660617,
+   "vsp": 0.011999693875,
+   "diff": -0.006039619268152646,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.923048526695351,
+   "vsp": 4.9242806411152005,
+   "diff": -0.00025021206337469393,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.31111111666665153,
+   "vsp": 0.305697543301,
+   "diff": 0.008700385766225647,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748812241044e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.0,
+   "vsp": 0.01690760522,
+   "diff": -0.027172936960714284,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Roll inertia",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7369517693397005,
+   "diff": -0.00048398478497141043,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Pitch inertia",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.038509290634849314,
+   "diff": -0.051054712405638976,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4212",
+   "quantity": "Yaw inertia",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7737797435174063,
+   "diff": -0.0006344770447769375,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4212"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.087000000000002,
+   "vsp": 6.094528834903,
+   "diff": -0.0012353432245459201,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2096102141291338,
+   "vsp": 1.209965529268,
+   "diff": -0.00029365724086468487,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.01138885566023321,
+   "vsp": 0.011402989127,
+   "diff": -0.0012394527969271172,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.8748884082051696,
+   "vsp": 4.8756230679232,
+   "diff": -0.00015068017108710085,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.31111111666665137,
+   "vsp": 0.307743260983,
+   "diff": 0.005412625205868302,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666277,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748901058884e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.0,
+   "vsp": 0.008355019086,
+   "diff": -0.013427709245357144,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Roll inertia",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.736667586009267,
+   "diff": -0.0003204268350714554,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Pitch inertia",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.037807690567902334,
+   "diff": -0.03344506560350256,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 2410",
+   "quantity": "Yaw inertia",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7733623267808245,
+   "diff": -0.00039924485959705596,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "2410"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 6.087000000000002,
+   "vsp": 6.124879362852,
+   "diff": -0.00618450758095574,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2096102141291338,
+   "vsp": 1.213687242194,
+   "diff": -0.0033592081412143647,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Drag coefficient",
+   "unit": "",
+   "adapts": 0.01138885566023321,
+   "vsp": 0.01145977559,
+   "diff": -0.0061885967320927686,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Mass of one side",
+   "unit": "kg",
+   "adapts": 4.899048720844144,
+   "vsp": 4.8999034902816,
+   "diff": -0.0001744461782056859,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "CG along the chord",
+   "unit": "m",
+   "adapts": 0.3111111166666515,
+   "vsp": 0.30672490037,
+   "diff": 0.00704927619104702,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "CG along the span",
+   "unit": "m",
+   "adapts": 1.1111110416666279,
+   "vsp": 1.111111111111,
+   "diff": -2.7777748812241044e-08,
+   "how": "part of the half span",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.0,
+   "vsp": 0.016786964977,
+   "diff": -0.026979050855892858,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Roll inertia",
+   "unit": "m^2",
+   "adapts": 1.736111111111111,
+   "vsp": 1.7367171873207885,
+   "diff": -0.00034897806856656384,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Pitch inertia",
+   "unit": "m^2",
+   "adapts": 0.036543209876541916,
+   "vsp": 0.0380561529923699,
+   "diff": -0.03975554534194039,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "airfoils",
+   "case": "NACA 4210",
+   "quantity": "Yaw inertia",
+   "unit": "m^2",
+   "adapts": 1.7726543209876542,
+   "vsp": 1.7735611878938746,
+   "diff": -0.0005113254126277727,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "airfoil": "4210"
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "Mass",
+   "unit": "kg",
+   "adapts": 19.025377705925905,
+   "vsp": 19.032862303571,
+   "diff": -0.0003932460354999585,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "CG along the length",
+   "unit": "m",
+   "adapts": 1.2297588421298749,
+   "vsp": 1.229989241513,
+   "diff": -0.0003702847228797704,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "CG height",
+   "unit": "m",
+   "adapts": 0.010601092907074817,
+   "vsp": 0.010915623485,
+   "diff": -0.0005054955716654712,
+   "how": "part of the MAC",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "Roll inertia",
+   "unit": "kg m^2",
+   "adapts": 20.21435377669157,
+   "vsp": 20.236278808329,
+   "diff": -0.0010834517474826405,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "Pitch inertia",
+   "unit": "kg m^2",
+   "adapts": 8.328622278003087,
+   "vsp": 8.326423022434,
+   "diff": 0.0002641296944872196,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "Yaw inertia",
+   "unit": "kg m^2",
+   "adapts": 20.86595309742593,
+   "vsp": 20.881786194814,
+   "diff": -0.0007582252418619126,
+   "how": "relative",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "aircraft",
+   "case": "Aircraft with parts that do not touch",
+   "quantity": "Product of inertia",
+   "unit": "kg m^2",
+   "adapts": 1.4374284932026737,
+   "vsp": 1.43747574077,
+   "diff": -5.674413514545836e-06,
+   "how": "part of the pitch inertia",
+   "limited": true,
+   "accepted": true
+  },
+  {
+   "group": "factor",
+   "case": "Wing, 6 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.121296,
+   "vsp": 1.121330653521,
+   "diff": -3.09039273037237e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.06
+  },
+  {
+   "group": "factors",
+   "case": "Wing, 6 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.121296,
+   "vsp": 1.1523956704317777,
+   "diff": -0.02698697264293371,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "tc": 0.06,
+   "each": {
+    "HOERNER": 1.120811487357,
+    "DATCOM": 1.195786800801,
+    "TORENBEEK": 1.16334201916,
+    "KROO": 1.145397078834,
+    "SHEVELL": 1.121330653521,
+    "COVERT": 1.10867844152,
+    "EDET_CONV": 1.200718358157,
+    "JENKINSON_WING": 1.203862502257,
+    "SCHEMENSKY_4_SERIES_AF": 1.111633692279
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Wing, 9 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.186561,
+   "vsp": 1.186619231167,
+   "diff": -4.907316978406942e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.09
+  },
+  {
+   "group": "factors",
+   "case": "Wing, 9 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.186561,
+   "vsp": 1.231122063431889,
+   "diff": -0.03619548764130669,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "tc": 0.09,
+   "each": {
+    "HOERNER": 1.183991588343,
+    "DATCOM": 1.265410435944,
+    "TORENBEEK": 1.249636635555,
+    "KROO": 1.227938899344,
+    "SHEVELL": 1.186619231167,
+    "COVERT": 1.165329694499,
+    "EDET_CONV": 1.308897774151,
+    "JENKINSON_WING": 1.316718184805,
+    "SCHEMENSKY_4_SERIES_AF": 1.175556127079
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Wing, 12 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.260736,
+   "vsp": 1.260828969788,
+   "diff": -7.373703351337028e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.12
+  },
+  {
+   "group": "factors",
+   "case": "Wing, 12 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.260736,
+   "vsp": 1.316718152001222,
+   "diff": -0.042516427616750944,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "tc": 0.12,
+   "each": {
+    "HOERNER": 1.252524665295,
+    "DATCOM": 1.344547597148,
+    "TORENBEEK": 1.344852657382,
+    "KROO": 1.317043235268,
+    "SHEVELL": 1.260828969788,
+    "COVERT": 1.226441807348,
+    "EDET_CONV": 1.416647503118,
+    "JENKINSON_WING": 1.442694376278,
+    "SCHEMENSKY_4_SERIES_AF": 1.244882556386
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Wing, 15 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.350625,
+   "vsp": 1.3507701478,
+   "diff": -0.00010745558764122868,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.15
+  },
+  {
+   "group": "factors",
+   "case": "Wing, 15 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.350625,
+   "vsp": 1.413506174675,
+   "diff": -0.0444859568366993,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "tc": 0.15,
+   "each": {
+    "HOERNER": 1.330496335581,
+    "DATCOM": 1.440460765322,
+    "TORENBEEK": 1.455799882087,
+    "KROO": 1.412708050144,
+    "SHEVELL": 1.3507701478,
+    "COVERT": 1.29541936959,
+    "EDET_CONV": 1.530123544989,
+    "JENKINSON_WING": 1.586166080637,
+    "SCHEMENSKY_4_SERIES_AF": 1.319611395925
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Wing, 18 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.4649759999999998,
+   "vsp": 1.465206096963,
+   "diff": -0.00015704068081424217,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.18
+  },
+  {
+   "group": "factors",
+   "case": "Wing, 18 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.4649759999999998,
+   "vsp": 1.5272878257356668,
+   "diff": -0.04079900637304726,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "tc": 0.18,
+   "each": {
+    "HOERNER": 1.423165673389,
+    "DATCOM": 1.562495157447,
+    "TORENBEEK": 1.59124258217,
+    "KROO": 1.514937847395,
+    "SHEVELL": 1.465206096963,
+    "COVERT": 1.37664512224,
+    "EDET_CONV": 1.660633345731,
+    "JENKINSON_WING": 1.751518433454,
+    "SCHEMENSKY_4_SERIES_AF": 1.399746172832
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Wing, 21 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.6144809999999998,
+   "vsp": 1.614825886176,
+   "diff": -0.00021357483735721426,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "tc": 0.21
+  },
+  {
+   "group": "factors",
+   "case": "Wing, 21 % thick",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.6144809999999998,
+   "vsp": 1.6639448668405556,
+   "diff": -0.0297268664522979,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "tc": 0.21,
+   "each": {
+    "HOERNER": 1.536943380315,
+    "DATCOM": 1.72204959661,
+    "TORENBEEK": 1.761867429259,
+    "KROO": 1.623720497355,
+    "SHEVELL": 1.614825886176,
+    "COVERT": 1.475460860003,
+    "EDET_CONV": 1.812250185921,
+    "JENKINSON_WING": 1.943108605236,
+    "SCHEMENSKY_4_SERIES_AF": 1.48527736069
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Body, length / diameter 4",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.9475000000000002,
+   "vsp": 1.945290024742,
+   "diff": 0.001136064663824803,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "fineness": 4.0
+  },
+  {
+   "group": "factors",
+   "case": "Body, length / diameter 4",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.9475000000000002,
+   "vsp": 1.4278992707934999,
+   "diff": 0.3638917253019902,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "fineness": 4.0,
+   "each": {
+    "HOERNER_STREAMBODY": 1.296394329416,
+    "TORENBEEK": 1.333909053953,
+    "SHEVELL": 1.408820286482,
+    "COVERT": 1.322336642792,
+    "JENKINSON_FUSE": 1.260645287376,
+    "SCHEMENSKY_FUSE": 1.945290024742
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Body, length / diameter 6",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2927777777777776,
+   "vsp": 1.292274178705,
+   "diff": 0.0003896998648399744,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "fineness": 6.0
+  },
+  {
+   "group": "factors",
+   "case": "Body, length / diameter 6",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.2927777777777776,
+   "vsp": 1.1840003836678334,
+   "diff": 0.09187276930854542,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "fineness": 6.0,
+   "each": {
+    "HOERNER_STREAMBODY": 1.13431538996,
+    "TORENBEEK": 1.167112906597,
+    "SHEVELL": 1.207900032226,
+    "COVERT": 1.157005974589,
+    "JENKINSON_FUSE": 1.14539381993,
+    "SCHEMENSKY_FUSE": 1.292274178705
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Body, length / diameter 8",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.1371875,
+   "vsp": 1.137003572775,
+   "diff": 0.00016176486108222005,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "fineness": 8.0
+  },
+  {
+   "group": "factors",
+   "case": "Body, length / diameter 8",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.1371875,
+   "vsp": 1.1082284636753332,
+   "diff": 0.026130926315163325,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "fineness": 8.0,
+   "each": {
+    "HOERNER_STREAMBODY": 1.079885194506,
+    "TORENBEEK": 1.104555764033,
+    "SHEVELL": 1.131050193462,
+    "COVERT": 1.101484703012,
+    "JENKINSON_FUSE": 1.095391354264,
+    "SCHEMENSKY_FUSE": 1.137003572775
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Body, length / diameter 10",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.085,
+   "vsp": 1.084918376926,
+   "diff": 7.523429940528631e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "fineness": 10.0
+  },
+  {
+   "group": "factors",
+   "case": "Body, length / diameter 10",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.085,
+   "vsp": 1.0748286164588334,
+   "diff": 0.009463260826342267,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "fineness": 10.0,
+   "each": {
+    "HOERNER_STREAMBODY": 1.054385614941,
+    "TORENBEEK": 1.073309119701,
+    "SHEVELL": 1.092267789873,
+    "COVERT": 1.075474251281,
+    "JENKINSON_FUSE": 1.068616546031,
+    "SCHEMENSKY_FUSE": 1.084918376926
+   }
+  },
+  {
+   "group": "factor",
+   "case": "Body, length / diameter 12",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.0647222222222223,
+   "vsp": 1.06468430633,
+   "diff": 3.561233315540106e-05,
+   "how": "relative",
+   "limited": true,
+   "accepted": true,
+   "fineness": 12.0
+  },
+  {
+   "group": "factors",
+   "case": "Body, length / diameter 12",
+   "quantity": "Form factor",
+   "unit": "",
+   "adapts": 1.0647222222222223,
+   "vsp": 1.0571055347120002,
+   "diff": 0.007205229052459041,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "fineness": 12.0,
+   "each": {
+    "HOERNER_STREAMBODY": 1.040101409379,
+    "TORENBEEK": 1.055078858304,
+    "SHEVELL": 1.069501537839,
+    "COVERT": 1.060903972337,
+    "JENKINSON_FUSE": 1.052363124083,
+    "SCHEMENSKY_FUSE": 1.06468430633
+   }
+  },
+  {
+   "group": "hidden",
+   "case": "Lift + cruise template",
+   "quantity": "Wetted area",
+   "unit": "m^2",
+   "adapts": 9.143257043527484,
+   "vsp": 8.674095980573,
+   "diff": 0.05408760336584283,
+   "how": "relative",
+   "limited": false,
+   "accepted": true,
+   "whole": 9.207053902533
+  }
+ ],
+ "raw": {
+  "wet_base_t6_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.035655410527
+    ],
+    "Total_Wet_Area": [
+     6.035655410527
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.309707012613,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     33.5351911464
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.715100011995
+    ],
+    "Total_Izz": [
+     34.242746760342
+    ],
+    "Total_Mass": [
+     19.314097313687
+    ]
+   }
+  },
+  "wet_base_t9_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.072947485212
+    ],
+    "Total_Wet_Area": [
+     6.072947485212
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.308339458688,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     33.747098369685
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.729679822113
+    ],
+    "Total_Izz": [
+     34.459775732563
+    ],
+    "Total_Mass": [
+     19.433431952679
+    ]
+   }
+  },
+  "wet_base_t12_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.11852736742
+    ],
+    "Total_Wet_Area": [
+     6.11852736742
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306780559254,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     34.00696540323
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.748034380342
+    ],
+    "Total_Izz": [
+     34.724706392887
+    ],
+    "Total_Mass": [
+     19.579287575743
+    ]
+   }
+  },
+  "wet_base_t15_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.171301618888
+    ],
+    "Total_Wet_Area": [
+     6.171301618888
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.305091968646,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     34.308741246723
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.769841851563
+    ],
+    "Total_Izz": [
+     35.031118592482
+    ],
+    "Total_Mass": [
+     19.748165180441
+    ]
+   }
+  },
+  "wet_base_t18_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.230483360492
+    ],
+    "Total_Wet_Area": [
+     6.230483360492
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.303317800293,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     34.648083662792
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.794889797175
+    ],
+    "Total_Izz": [
+     35.374399028739
+    ],
+    "Total_Mass": [
+     19.937546753575
+    ]
+   }
+  },
+  "wet_base_t21_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.295436734823
+    ],
+    "Total_Wet_Area": [
+     6.295436734823
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.301492595825,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     35.021494044633
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.823023381334
+    ],
+    "Total_Izz": [
+     35.750826390294
+    ],
+    "Total_Mass": [
+     20.145397551434
+    ]
+   }
+  },
+  "wet_base_t24_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.365644455016
+    ],
+    "Total_Wet_Area": [
+     6.365644455016
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.299643354168,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     35.42613773957
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.854134132666
+    ],
+    "Total_Izz": [
+     36.157379226604
+    ],
+    "Total_Mass": [
+     20.37006225605
+    ]
+   }
+  },
+  "wet_sweep30_t12_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.14705304231
+    ],
+    "Total_Wet_Area": [
+     6.14705304231
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.947125205653,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     34.165463356586
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     3.148840656643
+    ],
+    "Total_Izz": [
+     37.283966659059
+    ],
+    "Total_Mass": [
+     19.670569735393
+    ]
+   }
+  },
+  "wet_dihedral5_t12_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.141894583394
+    ],
+    "Total_Wet_Area": [
+     6.141894583394
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306780462837,
+     0.0,
+     0.097170175047
+    ],
+    "Total_Ixx": [
+     34.212442921173
+    ],
+    "Total_Ixz": [
+     -0.068016842069
+    ],
+    "Total_Iyy": [
+     0.826423837983
+    ],
+    "Total_Izz": [
+     34.857392231514
+    ],
+    "Total_Mass": [
+     19.654062666862
+    ]
+   }
+  },
+  "wet_dihedral10_t12_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.212897185121
+    ],
+    "Total_Wet_Area": [
+     6.212897185121
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.30678017651,
+     -0.0,
+     0.195839846117
+    ],
+    "Total_Ixx": [
+     34.842112381289
+    ],
+    "Total_Ixz": [
+     -0.13866823499
+    ],
+    "Total_Iyy": [
+     1.069930662863
+    ],
+    "Total_Izz": [
+     35.26056403493
+    ],
+    "Total_Mass": [
+     19.881270992389
+    ]
+   }
+  },
+  "wet_cranked_t12_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.076652075117
+    ],
+    "Total_Wet_Area": [
+     6.076652075117
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.468894800531,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     33.55812539546
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.164872132111
+    ],
+    "Total_Izz": [
+     34.693493315415
+    ],
+    "Total_Mass": [
+     19.445286640375
+    ]
+   }
+  },
+  "half_base_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.05926368371
+    ],
+    "Total_Wet_Area": [
+     3.05926368371
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306780559254,
+     1.111111111111,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.917502716589
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.374017190171
+    ],
+    "Total_Izz": [
+     5.276373211417
+    ],
+    "Total_Mass": [
+     9.789643787872
+    ]
+   }
+  },
+  "half_sweep30_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.073526521155
+    ],
+    "Total_Wet_Area": [
+     3.073526521155
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.947125205653,
+     1.111111111111,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.940404681137
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.574420328321
+    ],
+    "Total_Izz": [
+     6.499656332374
+    ],
+    "Total_Mass": [
+     9.835284867696
+    ]
+   }
+  },
+  "half_dihedral5_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.070947291697
+    ],
+    "Total_Wet_Area": [
+     3.070947291697
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306780462837,
+     1.111112046448,
+     0.097170175047
+    ],
+    "Total_Ixx": [
+     4.974063586143
+    ],
+    "Total_Ixz": [
+     -0.034008421035
+    ],
+    "Total_Iyy": [
+     0.413211918991
+    ],
+    "Total_Izz": [
+     5.296538241313
+    ],
+    "Total_Mass": [
+     9.827031333431
+    ]
+   }
+  },
+  "half_dihedral10_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.106448592561
+    ],
+    "Total_Wet_Area": [
+     3.106448592561
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.30678017651,
+     1.111114824055,
+     0.195839846117
+    ],
+    "Total_Ixx": [
+     5.148584668977
+    ],
+    "Total_Ixz": [
+     -0.069334117495
+    ],
+    "Total_Iyy": [
+     0.534965331432
+    ],
+    "Total_Izz": [
+     5.357810495798
+    ],
+    "Total_Mass": [
+     9.940635496194
+    ]
+   }
+  },
+  "half_cranked_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.038326037559
+    ],
+    "Total_Wet_Area": [
+     3.038326037559
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.468894800531,
+     1.118524320204,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.615096163175
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.582436066055
+    ],
+    "Total_Izz": [
+     5.182780123153
+    ],
+    "Total_Mass": [
+     9.722643320187
+    ]
+   }
+  },
+  "thin_base_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.000010779301
+    ],
+    "Total_Wet_Area": [
+     6.000010779301
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.31111067451,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     16.666697132844
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.350816820589
+    ],
+    "Total_Izz": [
+     17.017512906083
+    ],
+    "Total_Mass": [
+     9.600017246881
+    ]
+   }
+  },
+  "thin_sweep30_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.00001414569
+    ],
+    "Total_Wet_Area": [
+     6.00001414569
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.952610819058,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     16.666706483924
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.510985610284
+    ],
+    "Total_Izz": [
+     18.177691046858
+    ],
+    "Total_Mass": [
+     9.600022633103
+    ]
+   }
+  },
+  "thin_dihedral10_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.092570615604
+    ],
+    "Total_Wet_Area": [
+     6.092570615604
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.311110674483,
+     -0.0,
+     0.195918861857
+    ],
+    "Total_Ixx": [
+     17.075815820896
+    ],
+    "Total_Ixz": [
+     -0.068966319508
+    ],
+    "Total_Iyy": [
+     0.508236749448
+    ],
+    "Total_Izz": [
+     17.280035478815
+    ],
+    "Total_Mass": [
+     9.748112984966
+    ]
+   }
+  },
+  "body_fuselage_0": {
+   "a": {
+    "Total_Theo_Area": [
+     1.907939346343
+    ],
+    "Total_Wet_Area": [
+     1.907939346343
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.151180314165,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.113195473219
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     2.417688466261
+    ],
+    "Total_Izz": [
+     2.417688466261
+    ],
+    "Total_Mass": [
+     6.105405908298
+    ]
+   }
+  },
+  "body_pointed_0": {
+   "a": {
+    "Total_Theo_Area": [
+     1.824478876624
+    ],
+    "Total_Wet_Area": [
+     1.824478876624
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.102899097638,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.054727639798
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.046252125979
+    ],
+    "Total_Izz": [
+     1.046252125962
+    ],
+    "Total_Mass": [
+     2.919057172752
+    ]
+   }
+  },
+  "body_conical_0": {
+   "a": {
+    "Total_Theo_Area": [
+     1.467031379083
+    ],
+    "Total_Wet_Area": [
+     1.467031379083
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.023655516122,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.084470814485
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.121041955141
+    ],
+    "Total_Izz": [
+     1.121041955141
+    ],
+    "Total_Mass": [
+     4.694500413065
+    ]
+   }
+  },
+  "body_pod_0": {
+   "a": {
+    "Total_Theo_Area": [
+     0.227311453487
+    ],
+    "Total_Wet_Area": [
+     0.227311453487
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.391764246673,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.001612094401
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.03410040989
+    ],
+    "Total_Izz": [
+     0.03410040989
+    ],
+    "Total_Mass": [
+     0.727396651157
+    ]
+   }
+  },
+  "body_short_0": {
+   "a": {
+    "Total_Theo_Area": [
+     0.646812189871
+    ],
+    "Total_Wet_Area": [
+     0.646812189871
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.434134218424,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.033185411172
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.117486864569
+    ],
+    "Total_Izz": [
+     0.117486864569
+    ],
+    "Total_Mass": [
+     2.069799007588
+    ]
+   }
+  },
+  "foil_0010_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.087286060216
+    ],
+    "Total_Wet_Area": [
+     6.087286060216
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.307837375831,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     33.828758283455
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.735398601136
+    ],
+    "Total_Izz": [
+     34.54315209786
+    ],
+    "Total_Mass": [
+     19.479315392691
+    ]
+   }
+  },
+  "foilhalf_0010_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.043643030108
+    ],
+    "Total_Wet_Area": [
+     3.043643030108
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.307837375831,
+     1.111111111111,
+     0.0
+    ],
+    "Total_Ixx": [
+     4.890110380807
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.367699300568
+    ],
+    "Total_Izz": [
+     5.247307288009
+    ],
+    "Total_Mass": [
+     9.739657696346
+    ]
+   }
+  },
+  "foil_0012_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.11852736742
+    ],
+    "Total_Wet_Area": [
+     6.11852736742
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306780559254,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     34.00696540323
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.748034380342
+    ],
+    "Total_Izz": [
+     34.724706392887
+    ],
+    "Total_Mass": [
+     19.579287575743
+    ]
+   }
+  },
+  "foilhalf_0012_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.05926368371
+    ],
+    "Total_Wet_Area": [
+     3.05926368371
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306780559254,
+     1.111111111111,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.917502716589
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.374017190171
+    ],
+    "Total_Izz": [
+     5.276373211417
+    ],
+    "Total_Mass": [
+     9.789643787872
+    ]
+   }
+  },
+  "foil_2412_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.12498924347
+    ],
+    "Total_Wet_Area": [
+     6.12498924347
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306726130466,
+     0.0,
+     0.008386220697
+    ],
+    "Total_Ixx": [
+     34.043205509283
+    ],
+    "Total_Ixz": [
+     -0.000907970679
+    ],
+    "Total_Iyy": [
+     0.749734456309
+    ],
+    "Total_Izz": [
+     34.761964985586
+    ],
+    "Total_Mass": [
+     19.599965579105
+    ]
+   }
+  },
+  "foilhalf_2412_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.062494621735
+    ],
+    "Total_Wet_Area": [
+     3.062494621735
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306726130466,
+     1.111111111111,
+     0.008386220697
+    ],
+    "Total_Ixx": [
+     4.922858570009
+    ],
+    "Total_Ixz": [
+     -0.000453985339
+    ],
+    "Total_Iyy": [
+     0.374867228155
+    ],
+    "Total_Izz": [
+     5.28223830816
+    ],
+    "Total_Mass": [
+     9.799982789553
+    ]
+   }
+  },
+  "foil_4212_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.154664960065
+    ],
+    "Total_Wet_Area": [
+     6.154664960065
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.305732720897,
+     -0.0,
+     0.016896168866
+    ],
+    "Total_Ixx": [
+     34.209115598376
+    ],
+    "Total_Ixz": [
+     -0.012919718809
+    ],
+    "Total_Iyy": [
+     0.758264381567
+    ],
+    "Total_Izz": [
+     34.934315006135
+    ],
+    "Total_Mass": [
+     19.694927872208
+    ]
+   }
+  },
+  "foilhalf_4212_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.077332480032
+    ],
+    "Total_Wet_Area": [
+     3.077332480032
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.305732720897,
+     1.111111111111,
+     0.016896168866
+    ],
+    "Total_Ixx": [
+     4.947194915109
+    ],
+    "Total_Ixz": [
+     -0.006459859405
+    ],
+    "Total_Iyy": [
+     0.379132190784
+    ],
+    "Total_Izz": [
+     5.309794618989
+    ],
+    "Total_Mass": [
+     9.847463936104
+    ]
+   }
+  },
+  "foil_2410_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.093805969944
+    ],
+    "Total_Wet_Area": [
+     6.093805969944
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.30778103671,
+     0.0,
+     0.008348934395
+    ],
+    "Total_Ixx": [
+     33.865314538423
+    ],
+    "Total_Ixz": [
+     -0.000870063639
+    ],
+    "Total_Iyy": [
+     0.737085994285
+    ],
+    "Total_Izz": [
+     34.580726677458
+    ],
+    "Total_Mass": [
+     19.50017910382
+    ]
+   }
+  },
+  "foilhalf_2410_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.046902984972
+    ],
+    "Total_Wet_Area": [
+     3.046902984972
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.30778103671,
+     1.111111111111,
+     0.008348934395
+    ],
+    "Total_Ixx": [
+     4.895509674261
+    ],
+    "Total_Ixz": [
+     -0.000435031819
+    ],
+    "Total_Iyy": [
+     0.368542997142
+    ],
+    "Total_Izz": [
+     5.253215743779
+    ],
+    "Total_Mass": [
+     9.75008955191
+    ]
+   }
+  },
+  "foil_4210_0": {
+   "a": {
+    "Total_Theo_Area": [
+     6.124061919111
+    ],
+    "Total_Wet_Area": [
+     6.124061919111
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306766920474,
+     -0.0,
+     0.016776391496
+    ],
+    "Total_Ixx": [
+     34.034426307494
+    ],
+    "Total_Ixz": [
+     -0.012542448073
+    ],
+    "Total_Iyy": [
+     0.745597619807
+    ],
+    "Total_Izz": [
+     34.756303746874
+    ],
+    "Total_Mass": [
+     19.596998141154
+    ]
+   }
+  },
+  "foilhalf_4210_0": {
+   "a": {
+    "Total_Theo_Area": [
+     3.062030959555
+    ],
+    "Total_Wet_Area": [
+     3.062030959555
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306766920474,
+     1.111111111111,
+     0.016776391496
+    ],
+    "Total_Ixx": [
+     4.920300720936
+    ],
+    "Total_Ixz": [
+     -0.006271224036
+    ],
+    "Total_Iyy": [
+     0.372798809903
+    ],
+    "Total_Izz": [
+     5.281239440626
+    ],
+    "Total_Mass": [
+     9.798499070577
+    ]
+   }
+  },
+  "apart_0": {
+   "a": {
+    "Theo_Area": [
+     6.008461971744,
+     0.800123558388,
+     0.300212578655,
+     1.824478876624,
+     0.212206081796,
+     0.212206081796
+    ],
+    "Total_Theo_Area": [
+     9.357689149004
+    ],
+    "Total_Wet_Area": [
+     9.357689149004
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.229877919145,
+     2.7159318e-05,
+     0.010896699299
+    ],
+    "Total_Ixx": [
+     20.238396134574
+    ],
+    "Total_Ixz": [
+     1.438120615252
+    ],
+    "Total_Iyy": [
+     8.326711735556
+    ],
+    "Total_Izz": [
+     20.884240277758
+    ],
+    "Total_Mass": [
+     19.03477253818
+    ]
+   }
+  },
+  "template_0": {
+   "a": {
+    "Total_Theo_Area": [
+     9.205325005471
+    ],
+    "Total_Wet_Area": [
+     8.672757668815
+    ]
+   }
+  },
+  "wet_base_t6_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.036879750672
+    ],
+    "Total_Wet_Area": [
+     6.036879750672
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.309642941043,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     33.54199825389
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.715498113721
+    ],
+    "Total_Izz": [
+     34.249941533964
+    ],
+    "Total_Mass": [
+     19.31801520215
+    ]
+   }
+  },
+  "wet_base_t9_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.073757354272
+    ],
+    "Total_Wet_Area": [
+     6.073757354272
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.308296886621,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     33.751609554281
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.729960361462
+    ],
+    "Total_Izz": [
+     34.464543632421
+    ],
+    "Total_Mass": [
+     19.436023533669
+    ]
+   }
+  },
+  "wet_base_t12_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.119122050499
+    ],
+    "Total_Wet_Area": [
+     6.119122050499
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306749295991,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     34.010290895161
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.748261169453
+    ],
+    "Total_Izz": [
+     34.728215279831
+    ],
+    "Total_Mass": [
+     19.581190561595
+    ]
+   }
+  },
+  "wet_base_t15_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.171820942569
+    ],
+    "Total_Wet_Area": [
+     6.171820942569
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.305064914618,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     34.311661275423
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.770061654967
+    ],
+    "Total_Izz": [
+     35.034188630315
+    ],
+    "Total_Mass": [
+     19.749827016222
+    ]
+   }
+  },
+  "wet_base_t18_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.230985997797
+    ],
+    "Total_Wet_Area": [
+     6.230985997797
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.303292069177,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     34.650927910334
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.79512451648
+    ],
+    "Total_Izz": [
+     35.377374359449
+    ],
+    "Total_Mass": [
+     19.939155192951
+    ]
+   }
+  },
+  "wet_base_t21_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.295953281007
+    ],
+    "Total_Wet_Area": [
+     6.295953281007
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.301466786614,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     35.024436596932
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.823286477362
+    ],
+    "Total_Izz": [
+     35.753886336063
+    ],
+    "Total_Mass": [
+     20.147050499222
+    ]
+   }
+  },
+  "wet_base_t24_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.366196647901
+    ],
+    "Total_Wet_Area": [
+     6.366196647901
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.299616535542,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     35.429303875707
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.854436736779
+    ],
+    "Total_Izz": [
+     36.160651171088
+    ],
+    "Total_Mass": [
+     20.371829273284
+    ]
+   }
+  },
+  "wet_sweep30_t12_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.147659410398
+    ],
+    "Total_Wet_Area": [
+     6.147659410398
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.947093139159,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     34.168853753497
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     3.149406014049
+    ],
+    "Total_Izz": [
+     37.287879042756
+    ],
+    "Total_Mass": [
+     19.672510113275
+    ]
+   }
+  },
+  "wet_dihedral5_t12_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.142491533514
+    ],
+    "Total_Wet_Area": [
+     6.142491533514
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306749199512,
+     0.0,
+     0.097170122329
+    ],
+    "Total_Ixx": [
+     34.215788639879
+    ],
+    "Total_Ixz": [
+     -0.068016468466
+    ],
+    "Total_Iyy": [
+     0.826658960091
+    ],
+    "Total_Izz": [
+     34.860914577919
+    ],
+    "Total_Mass": [
+     19.655972907244
+    ]
+   }
+  },
+  "wet_dihedral10_t12_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.213501023866
+    ],
+    "Total_Wet_Area": [
+     6.213501023866
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306748913001,
+     0.0,
+     0.195839740518
+    ],
+    "Total_Ixx": [
+     34.845520085721
+    ],
+    "Total_Ixz": [
+     -0.138667473799
+    ],
+    "Total_Iyy": [
+     1.070191632154
+    ],
+    "Total_Izz": [
+     35.264127277314
+    ],
+    "Total_Mass": [
+     19.88320327637
+    ]
+   }
+  },
+  "wet_cranked_t12_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.077246517134
+    ],
+    "Total_Wet_Area": [
+     6.077246517134
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.46886352912,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     33.561445073267
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.165182296043
+    ],
+    "Total_Izz": [
+     34.697080914817
+    ],
+    "Total_Mass": [
+     19.447188854828
+    ]
+   }
+  },
+  "half_base_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.059561025249
+    ],
+    "Total_Wet_Area": [
+     3.059561025249
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306749295991,
+     1.111111111111,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.917990779929
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.374130584726
+    ],
+    "Total_Izz": [
+     5.276952972264
+    ],
+    "Total_Mass": [
+     9.790595280798
+    ]
+   }
+  },
+  "half_sweep30_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.073829705199
+    ],
+    "Total_Wet_Area": [
+     3.073829705199
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.947093139159,
+     1.111111111111,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.940902115468
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.574703007024
+    ],
+    "Total_Izz": [
+     6.500414760097
+    ],
+    "Total_Mass": [
+     9.836255056637
+    ]
+   }
+  },
+  "half_dihedral5_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.071245766757
+    ],
+    "Total_Wet_Area": [
+     3.071245766757
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306749199512,
+     1.111112047692,
+     0.097170122329
+    ],
+    "Total_Ixx": [
+     4.974557255626
+    ],
+    "Total_Ixz": [
+     -0.034008234233
+    ],
+    "Total_Iyy": [
+     0.413329480045
+    ],
+    "Total_Izz": [
+     5.297120224646
+    ],
+    "Total_Mass": [
+     9.827986453622
+    ]
+   }
+  },
+  "half_dihedral10_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.106750511933
+    ],
+    "Total_Wet_Area": [
+     3.106750511933
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306748913001,
+     1.111114828991,
+     0.195839740518
+    ],
+    "Total_Ixx": [
+     5.149095636288
+    ],
+    "Total_Ixz": [
+     -0.0693337369
+    ],
+    "Total_Iyy": [
+     0.535095816077
+    ],
+    "Total_Izz": [
+     5.358399232084
+    ],
+    "Total_Mass": [
+     9.941601638185
+    ]
+   }
+  },
+  "half_cranked_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.038623258567
+    ],
+    "Total_Wet_Area": [
+     3.038623258567
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.46886352912,
+     1.118524713563,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.615557518607
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.582591148022
+    ],
+    "Total_Izz": [
+     5.183375439382
+    ],
+    "Total_Mass": [
+     9.723594427414
+    ]
+   }
+  },
+  "thin_base_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.000012011193
+    ],
+    "Total_Wet_Area": [
+     6.000012011193
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.31111061008,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     16.666700555499
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.350817015684
+    ],
+    "Total_Izz": [
+     17.017516522366
+    ],
+    "Total_Mass": [
+     9.600019217908
+    ]
+   }
+  },
+  "thin_sweep30_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.000015788931
+    ],
+    "Total_Wet_Area": [
+     6.000015788931
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.952610733099,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     16.666711049215
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.510986310915
+    ],
+    "Total_Izz": [
+     18.177696311314
+    ],
+    "Total_Mass": [
+     9.600025262289
+    ]
+   }
+  },
+  "thin_dihedral10_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.092571866498
+    ],
+    "Total_Wet_Area": [
+     6.092571866498
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.311110610053,
+     0.0,
+     0.195918861849
+    ],
+    "Total_Ixx": [
+     17.075819327587
+    ],
+    "Total_Ixz": [
+     -0.068966319379
+    ],
+    "Total_Iyy": [
+     0.50823697878
+    ],
+    "Total_Izz": [
+     17.280039150892
+    ],
+    "Total_Mass": [
+     9.748114986397
+    ]
+   }
+  },
+  "body_fuselage_1": {
+   "a": {
+    "Total_Theo_Area": [
+     1.908893115176
+    ],
+    "Total_Wet_Area": [
+     1.908893115176
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.150902596918,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.113385437373
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     2.419843643485
+    ],
+    "Total_Izz": [
+     2.419843643485
+    ],
+    "Total_Mass": [
+     6.108457968564
+    ]
+   }
+  },
+  "body_pointed_1": {
+   "a": {
+    "Total_Theo_Area": [
+     1.825418066127
+    ],
+    "Total_Wet_Area": [
+     1.825418066127
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.102900143975,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     0.054820798451
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     1.046339610185
+    ],
+    "Total_Izz": [
+     1.046339610183
+    ],
+    "Total_Mass": [
+     2.919823846817
+    ]
+   }
+  },
+  "body_conical_1": {
+   "a": {
+    "Total_Theo_Area": [
+     1.467332804438
+    ],
+    "Total_Wet_Area": [
+     1.467332804438
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.023652707979,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.084553061345
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     1.121318336634
+    ],
+    "Total_Izz": [
+     1.121318336634
+    ],
+    "Total_Mass": [
+     4.695464974201
+    ]
+   }
+  },
+  "body_pod_1": {
+   "a": {
+    "Total_Theo_Area": [
+     0.227406640418
+    ],
+    "Total_Wet_Area": [
+     0.227406640418
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.391689369117,
+     0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     0.001614407288
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.034126724494
+    ],
+    "Total_Izz": [
+     0.034126724494
+    ],
+    "Total_Mass": [
+     0.727701249338
+    ]
+   }
+  },
+  "body_short_1": {
+   "a": {
+    "Total_Theo_Area": [
+     0.647404404266
+    ],
+    "Total_Wet_Area": [
+     0.647404404266
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.433946381984,
+     -0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     0.033278902792
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.117670393393
+    ],
+    "Total_Izz": [
+     0.117670393393
+    ],
+    "Total_Mass": [
+     2.07169409365
+    ]
+   }
+  },
+  "foil_0010_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.087999345132
+    ],
+    "Total_Wet_Area": [
+     6.087999345132
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.3077998469,
+     -0.0,
+     0.0
+    ],
+    "Total_Ixx": [
+     33.832735788593
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.735653163643
+    ],
+    "Total_Izz": [
+     34.547354543186
+    ],
+    "Total_Mass": [
+     19.481597904423
+    ]
+   }
+  },
+  "foilhalf_0010_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.043999672566
+    ],
+    "Total_Wet_Area": [
+     3.043999672566
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.3077998469,
+     1.111111111111,
+     0.0
+    ],
+    "Total_Ixx": [
+     4.890690175517
+    ],
+    "Total_Ixz": [
+     0.0
+    ],
+    "Total_Iyy": [
+     0.367826581821
+    ],
+    "Total_Izz": [
+     5.247999552813
+    ],
+    "Total_Mass": [
+     9.740798952212
+    ]
+   }
+  },
+  "foil_0012_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.119122050499
+    ],
+    "Total_Wet_Area": [
+     6.119122050499
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306749295991,
+     0.0,
+     -0.0
+    ],
+    "Total_Ixx": [
+     34.010290895161
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.748261169453
+    ],
+    "Total_Izz": [
+     34.728215279831
+    ],
+    "Total_Mass": [
+     19.581190561595
+    ]
+   }
+  },
+  "foilhalf_0012_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.059561025249
+    ],
+    "Total_Wet_Area": [
+     3.059561025249
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306749295991,
+     1.111111111111,
+     -0.0
+    ],
+    "Total_Ixx": [
+     4.917990779929
+    ],
+    "Total_Ixz": [
+     -0.0
+    ],
+    "Total_Iyy": [
+     0.374130584726
+    ],
+    "Total_Izz": [
+     5.276952972264
+    ],
+    "Total_Mass": [
+     9.790595280798
+    ]
+   }
+  },
+  "foil_2412_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.125592392844
+    ],
+    "Total_Wet_Area": [
+     6.125592392844
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306694668775,
+     0.0,
+     0.008392613612
+    ],
+    "Total_Ixx": [
+     34.046578953437
+    ],
+    "Total_Ixz": [
+     -0.000907563969
+    ],
+    "Total_Iyy": [
+     0.749964622848
+    ],
+    "Total_Izz": [
+     34.765523367676
+    ],
+    "Total_Mass": [
+     19.6018956571
+    ]
+   }
+  },
+  "foilhalf_2412_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.062796196422
+    ],
+    "Total_Wet_Area": [
+     3.062796196422
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.306694668775,
+     1.111111111111,
+     0.008392613612
+    ],
+    "Total_Ixx": [
+     4.923353885916
+    ],
+    "Total_Ixz": [
+     -0.000453781985
+    ],
+    "Total_Iyy": [
+     0.374982311424
+    ],
+    "Total_Izz": [
+     5.282826093035
+    ],
+    "Total_Mass": [
+     9.80094782855
+    ]
+   }
+  },
+  "foil_4212_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.155350801394
+    ],
+    "Total_Wet_Area": [
+     6.155350801394
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.305697543301,
+     0.0,
+     0.01690760522
+    ],
+    "Total_Ixx": [
+     34.212951889238
+    ],
+    "Total_Ixz": [
+     -0.012939081604
+    ],
+    "Total_Iyy": [
+     0.758522217505
+    ],
+    "Total_Izz": [
+     34.938357010417
+    ],
+    "Total_Mass": [
+     19.697122564459
+    ]
+   }
+  },
+  "foilhalf_4212_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.077675400697
+    ],
+    "Total_Wet_Area": [
+     3.077675400697
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.305697543301,
+     1.111111111111,
+     0.01690760522
+    ],
+    "Total_Ixx": [
+     4.947758312237
+    ],
+    "Total_Ixz": [
+     -0.006469540802
+    ],
+    "Total_Iyy": [
+     0.379261108752
+    ],
+    "Total_Izz": [
+     5.310460872826
+    ],
+    "Total_Mass": [
+     9.84856128223
+    ]
+   }
+  },
+  "foil_2410_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.094528834903
+    ],
+    "Total_Wet_Area": [
+     6.094528834903
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.307743260983,
+     -0.0,
+     0.008355019086
+    ],
+    "Total_Ixx": [
+     33.869346174642
+    ],
+    "Total_Ixz": [
+     -0.000868323283
+    ],
+    "Total_Iyy": [
+     0.737344193111
+    ],
+    "Total_Izz": [
+     34.584985072951
+    ],
+    "Total_Mass": [
+     19.502492271691
+    ]
+   }
+  },
+  "foilhalf_2410_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.047264417452
+    ],
+    "Total_Wet_Area": [
+     3.047264417452
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.307743260983,
+     1.111111111111,
+     0.008355019086
+    ],
+    "Total_Ixx": [
+     4.896097610969
+    ],
+    "Total_Ixz": [
+     -0.000434161641
+    ],
+    "Total_Iyy": [
+     0.368672096556
+    ],
+    "Total_Izz": [
+     5.253917060123
+    ],
+    "Total_Mass": [
+     9.751246135845
+    ]
+   }
+  },
+  "foil_4210_1": {
+   "a": {
+    "Total_Theo_Area": [
+     6.124879362852
+    ],
+    "Total_Wet_Area": [
+     6.124879362852
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.30672490037,
+     0.0,
+     0.016786964977
+    ],
+    "Total_Ixx": [
+     34.03898643114
+    ],
+    "Total_Ixz": [
+     -0.012557697522
+    ],
+    "Total_Iyy": [
+     0.745885907496
+    ],
+    "Total_Izz": [
+     34.761114619156
+    ],
+    "Total_Mass": [
+     19.599613961126
+    ]
+   }
+  },
+  "foilhalf_4210_1": {
+   "a": {
+    "Total_Theo_Area": [
+     3.062439681426
+    ],
+    "Total_Wet_Area": [
+     3.062439681426
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     0.30672490037,
+     1.111111111111,
+     0.016786964977
+    ],
+    "Total_Ixx": [
+     4.920966079072
+    ],
+    "Total_Ixz": [
+     -0.006278848761
+    ],
+    "Total_Iyy": [
+     0.372942953748
+    ],
+    "Total_Izz": [
+     5.28203017308
+    ],
+    "Total_Mass": [
+     9.799806980563
+    ]
+   }
+  },
+  "apart_1": {
+   "a": {
+    "Theo_Area": [
+     6.008463415606,
+     0.800123835572,
+     0.300212844569,
+     1.825418066127,
+     0.212299031845,
+     0.212299031845
+    ],
+    "Total_Theo_Area": [
+     9.358816225565
+    ],
+    "Total_Wet_Area": [
+     9.358816225565
+    ]
+   },
+   "m": {
+    "Total_CG": [
+     1.229989241513,
+     6.25439e-07,
+     0.010915623485
+    ],
+    "Total_Ixx": [
+     20.236278808329
+    ],
+    "Total_Ixz": [
+     1.43747574077
+    ],
+    "Total_Iyy": [
+     8.326423022434
+    ],
+    "Total_Izz": [
+     20.881786194814
+    ],
+    "Total_Mass": [
+     19.032862303571
+    ]
+   }
+  },
+  "template_1": {
+   "a": {
+    "Total_Theo_Area": [
+     9.207053902533
+    ],
+    "Total_Wet_Area": [
+     8.674095980573
+    ]
+   }
+  },
+  "planforms": {
+   "p_base": {
+    "sizes": [
+     3.0,
+     5.0,
+     0.622222222222
+    ]
+   },
+   "p_ar2.5": {
+    "sizes": [
+     10.0,
+     5.0,
+     2.0
+    ]
+   },
+   "p_ar12": {
+    "sizes": [
+     2.083333333335,
+     5.0,
+     0.416666666667
+    ]
+   },
+   "p_taper03": {
+    "sizes": [
+     3.0,
+     5.0,
+     0.657988165681
+    ]
+   },
+   "p_sweep45": {
+    "sizes": [
+     3.0,
+     5.0,
+     0.622222222222
+    ]
+   },
+   "p_dihedral5": {
+    "sizes": [
+     3.011459512632,
+     5.000000000003,
+     0.622222222222
+    ]
+   },
+   "p_dihedral10": {
+    "sizes": [
+     3.046279835652,
+     4.999999999991,
+     0.622222222222
+    ]
+   },
+   "p_cranked": {
+    "sizes": [
+     2.975,
+     5.0,
+     0.617647048044
+    ]
+   }
+  },
+  "air": {
+   "h0": {
+    "Comp_CD": [
+     0.006461394303
+    ],
+    "Comp_Cf": [
+     0.003168424363
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     6845823.334560856
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.038768365817
+    ],
+    "FC_Mach": [
+     0.293860926043
+    ],
+    "FC_Pres": [
+     101325.0
+    ],
+    "FC_Rho": [
+     1.224978126207
+    ],
+    "FC_Temp": [
+     288.15
+    ]
+   },
+   "h1": {
+    "Comp_CD": [
+     0.00654497559
+    ],
+    "Comp_Cf": [
+     0.003209409478
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     6323779.502546385
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.039269853538
+    ],
+    "FC_Mach": [
+     0.297232488166
+    ],
+    "FC_Pres": [
+     89874.57050221058
+    ],
+    "FC_Rho": [
+     1.111622728023
+    ],
+    "FC_Temp": [
+     281.65
+    ]
+   },
+   "h2": {
+    "Comp_CD": [
+     0.006722495587
+    ],
+    "Comp_Cf": [
+     0.003296458597
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     5367513.705598323
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.040334973523
+    ],
+    "FC_Mach": [
+     0.304339086255
+    ],
+    "FC_Pres": [
+     70108.54467002592
+    ],
+    "FC_Rho": [
+     0.909105850006
+    ],
+    "FC_Temp": [
+     268.65
+    ]
+   },
+   "h3": {
+    "Comp_CD": [
+     0.007018384057
+    ],
+    "Comp_Cf": [
+     0.003441551156
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     4136635.7498244136
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.042110304341
+    ],
+    "FC_Mach": [
+     0.316024468114
+    ],
+    "FC_Pres": [
+     47181.027568364654
+    ],
+    "FC_Rho": [
+     0.659685364428
+    ],
+    "FC_Temp": [
+     249.15
+    ]
+   },
+   "h4": {
+    "Comp_CD": [
+     0.00761213785
+    ],
+    "Comp_Cf": [
+     0.003732705649
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     2559849.3268723884
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.045672827097
+    ],
+    "FC_Mach": [
+     0.338900186729
+    ],
+    "FC_Pres": [
+     22632.06397346292
+    ],
+    "FC_Rho": [
+     0.363911528499
+    ],
+    "FC_Temp": [
+     216.65
+    ]
+   },
+   "h5": {
+    "Comp_CD": [
+     0.008520357704
+    ],
+    "Comp_Cf": [
+     0.004178062453
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1362327.6538451384
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.051122146226
+    ],
+    "FC_Mach": [
+     0.338900186729
+    ],
+    "FC_Pres": [
+     12044.570862423201
+    ],
+    "FC_Rho": [
+     0.193670281146
+    ],
+    "FC_Temp": [
+     216.65
+    ]
+   },
+   "h6": {
+    "Comp_CD": [
+     0.009881355804
+    ],
+    "Comp_Cf": [
+     0.004845444652
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     619249.3133727878
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.059288134826
+    ],
+    "FC_Mach": [
+     0.338900186729
+    ],
+    "FC_Pres": [
+     5474.888669677775
+    ],
+    "FC_Rho": [
+     0.088033292345
+    ],
+    "FC_Temp": [
+     216.65
+    ]
+   }
+  },
+  "friction": {
+   "f0_0": {
+    "Comp_CD": [
+     0.014593238686
+    ],
+    "Comp_Cf": [
+     0.007155974519
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.087559432116
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f0_1": {
+    "Comp_CD": [
+     0.014472163938
+    ],
+    "Comp_Cf": [
+     0.007096604024
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.086832983629
+    ],
+    "FC_Mach": [
+     0.3
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f0_2": {
+    "Comp_CD": [
+     0.014264491125
+    ],
+    "Comp_Cf": [
+     0.006994769099
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.085586946753
+    ],
+    "FC_Mach": [
+     0.5
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f1_0": {
+    "Comp_CD": [
+     0.011535308652
+    ],
+    "Comp_Cf": [
+     0.005656480824
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     300000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.069211851913
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f1_1": {
+    "Comp_CD": [
+     0.011439604428
+    ],
+    "Comp_Cf": [
+     0.005609551078
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     300000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.068637626568
+    ],
+    "FC_Mach": [
+     0.3
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f1_2": {
+    "Comp_CD": [
+     0.01127544827
+    ],
+    "Comp_Cf": [
+     0.005529055082
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     300000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.067652689621
+    ],
+    "FC_Mach": [
+     0.5
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f2_0": {
+    "Comp_CD": [
+     0.009117254355
+    ],
+    "Comp_Cf": [
+     0.004470758086
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.054703526132
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f2_1": {
+    "Comp_CD": [
+     0.009041611841
+    ],
+    "Comp_Cf": [
+     0.004433665846
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.054249671043
+    ],
+    "FC_Mach": [
+     0.3
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f2_2": {
+    "Comp_CD": [
+     0.008911866422
+    ],
+    "Comp_Cf": [
+     0.00437004358
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.053471198534
+    ],
+    "FC_Mach": [
+     0.5
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f3_0": {
+    "Comp_CD": [
+     0.006125497314
+    ],
+    "Comp_Cf": [
+     0.003003713133
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     10000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.036752983884
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f3_1": {
+    "Comp_CD": [
+     0.00607467631
+    ],
+    "Comp_Cf": [
+     0.002978792427
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     10000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.03644805786
+    ],
+    "FC_Mach": [
+     0.3
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "f3_2": {
+    "Comp_CD": [
+     0.005987505855
+    ],
+    "Comp_Cf": [
+     0.00293604732
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     10000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.03592503513
+    ],
+    "FC_Mach": [
+     0.5
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "laminar": {
+   "l0": {
+    "Comp_CD": [
+     0.00856563285
+    ],
+    "Comp_Cf": [
+     0.004200263679
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.051393797102
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "l1": {
+    "Comp_CD": [
+     0.004945370432
+    ],
+    "Comp_Cf": [
+     0.002425023366
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     300000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.029672222591
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "l2": {
+    "Comp_CD": [
+     0.002708690941
+    ],
+    "Comp_Cf": [
+     0.00132824
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.016252145645
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "m0_0": {
+    "Comp_CD": [
+     0.014593238686
+    ],
+    "Comp_Cf": [
+     0.007155974519
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.087559432116
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "m2_0": {
+    "Comp_CD": [
+     0.008514493772
+    ],
+    "Comp_Cf": [
+     0.004175187002
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.05108696263
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "m0_1": {
+    "Comp_CD": [
+     0.013463280763
+    ],
+    "Comp_Cf": [
+     0.00660188572
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.080779684579
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "m2_1": {
+    "Comp_CD": [
+     0.007140272889
+    ],
+    "Comp_Cf": [
+     0.003501320848
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.042841637335
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "m0_2": {
+    "Comp_CD": [
+     0.012085646631
+    ],
+    "Comp_Cf": [
+     0.005926345837
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     100000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.072513879788
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "m2_2": {
+    "Comp_CD": [
+     0.005826522157
+    ],
+    "Comp_Cf": [
+     0.002857106979
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.034959132941
+    ],
+    "FC_Mach": [
+     0.0
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "drag_base_0": {
+   "d": {
+    "Comp_CD": [
+     0.011929066882
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.119122050499
+    ],
+    "Comp_f": [
+     0.035787200646
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "drag_base_1": {
+   "d": {
+    "Comp_CD": [
+     0.007952397844
+    ],
+    "Comp_Cf": [
+     0.003093470713
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     7241359.793891041
+    ],
+    "Comp_Swet": [
+     6.119122050499
+    ],
+    "Comp_f": [
+     0.023857193531
+    ],
+    "FC_Mach": [
+     0.499563574274
+    ],
+    "FC_Pres": [
+     101325.0
+    ],
+    "FC_Rho": [
+     1.224978126207
+    ],
+    "FC_Temp": [
+     288.15
+    ]
+   }
+  },
+  "drag_sweep30_0": {
+   "d": {
+    "Comp_CD": [
+     0.011581041837
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.147659410398
+    ],
+    "Comp_f": [
+     0.03474312551
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "drag_sweep30_1": {
+   "d": {
+    "Comp_CD": [
+     0.00772039029
+    ],
+    "Comp_Cf": [
+     0.003093470713
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     7241359.793891041
+    ],
+    "Comp_Swet": [
+     6.147659410398
+    ],
+    "Comp_f": [
+     0.023161170871
+    ],
+    "FC_Mach": [
+     0.499563574274
+    ],
+    "FC_Pres": [
+     101325.0
+    ],
+    "FC_Rho": [
+     1.224978126207
+    ],
+    "FC_Temp": [
+     288.15
+    ]
+   }
+  },
+  "drag_cranked_0": {
+   "d": {
+    "Comp_CD": [
+     0.011895608656
+    ],
+    "Comp_Cf": [
+     0.004646884494
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.617647048044
+    ],
+    "Comp_Re": [
+     812950.5457333121
+    ],
+    "Comp_Swet": [
+     6.077246517134
+    ],
+    "Comp_f": [
+     0.035389435751
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "drag_cranked_1": {
+   "d": {
+    "Comp_CD": [
+     0.007928562409
+    ],
+    "Comp_Cf": [
+     0.003097202908
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.617647048044
+    ],
+    "Comp_Re": [
+     7188114.375835723
+    ],
+    "Comp_Swet": [
+     6.077246517134
+    ],
+    "Comp_f": [
+     0.023587473166
+    ],
+    "FC_Mach": [
+     0.499563574274
+    ],
+    "FC_Pres": [
+     101325.0
+    ],
+    "FC_Rho": [
+     1.224978126207
+    ],
+    "FC_Temp": [
+     288.15
+    ]
+   }
+  },
+  "foildrag_0010": {
+   "d": {
+    "Comp_CD": [
+     0.011390772317
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.087999345132
+    ],
+    "Comp_f": [
+     0.03417231695
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   },
+   "f": {
+    "Comp_CD": [
+     0.011393575782
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.209907920091
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.087999345132
+    ],
+    "Comp_f": [
+     0.034180727347
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "foildrag_0012": {
+   "d": {
+    "Comp_CD": [
+     0.011929066882
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.119122050499
+    ],
+    "Comp_f": [
+     0.035787200646
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   },
+   "f": {
+    "Comp_CD": [
+     0.011931969031
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.260636488029
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.119122050499
+    ],
+    "Comp_f": [
+     0.035795907093
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "foildrag_2412": {
+   "d": {
+    "Comp_CD": [
+     0.011941680644
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.125592392844
+    ],
+    "Comp_f": [
+     0.035825041931
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   },
+   "f": {
+    "Comp_CD": [
+     0.01194528209
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.260709968313
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.125592392844
+    ],
+    "Comp_f": [
+     0.03583584627
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "foildrag_4212": {
+   "d": {
+    "Comp_CD": [
+     0.011999693875
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.155350801394
+    ],
+    "Comp_f": [
+     0.035999081626
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   },
+   "f": {
+    "Comp_CD": [
+     0.012049637306
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.265575437072
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.155350801394
+    ],
+    "Comp_f": [
+     0.036148911917
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "foildrag_2410": {
+   "d": {
+    "Comp_CD": [
+     0.011402989127
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.094528834903
+    ],
+    "Comp_f": [
+     0.03420896738
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   },
+   "f": {
+    "Comp_CD": [
+     0.011406338681
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.209965529268
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.094528834903
+    ],
+    "Comp_f": [
+     0.034219016042
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "foildrag_4210": {
+   "d": {
+    "Comp_CD": [
+     0.01145977559
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.124879362852
+    ],
+    "Comp_f": [
+     0.034379326771
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   },
+   "f": {
+    "Comp_CD": [
+     0.011498401113
+    ],
+    "Comp_Cf": [
+     0.004640388944
+    ],
+    "Comp_FFOut": [
+     1.213687242194
+    ],
+    "Comp_Lref": [
+     0.622222222222
+    ],
+    "Comp_Re": [
+     818972.4159210462
+    ],
+    "Comp_Swet": [
+     6.124879362852
+    ],
+    "Comp_f": [
+     0.034495203339
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "drag_fuselage_0": {
+   "d": {
+    "Comp_CD": [
+     0.007750364222
+    ],
+    "Comp_Cf": [
+     0.003610571016
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     2.50017999352
+    ],
+    "Comp_Re": [
+     3290751.079603267
+    ],
+    "Comp_Swet": [
+     1.908893115176
+    ],
+    "Comp_f": [
+     0.007750364222
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "drag_fuselage_1": {
+   "d": {
+    "Comp_CD": [
+     0.005341157644
+    ],
+    "Comp_Cf": [
+     0.002488222286
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     2.50017999352
+    ],
+    "Comp_Re": [
+     29096843.918415852
+    ],
+    "Comp_Swet": [
+     1.908893115176
+    ],
+    "Comp_f": [
+     0.005341157644
+    ],
+    "FC_Mach": [
+     0.499563574274
+    ],
+    "FC_Pres": [
+     101325.0
+    ],
+    "FC_Rho": [
+     1.224978126207
+    ],
+    "FC_Temp": [
+     288.15
+    ]
+   }
+  },
+  "drag_pod_0": {
+   "d": {
+    "Comp_CD": [
+     0.001144609651
+    ],
+    "Comp_Cf": [
+     0.004426109804
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.800390529679
+    ],
+    "Comp_Re": [
+     1053478.552132966
+    ],
+    "Comp_Swet": [
+     0.227406640418
+    ],
+    "Comp_f": [
+     0.001144609651
+    ],
+    "FC_Mach": [
+     0.059106456797
+    ],
+    "FC_Pres": [
+     95460.83934230592
+    ],
+    "FC_Rho": [
+     1.167248016636
+    ],
+    "FC_Temp": [
+     284.9
+    ]
+   }
+  },
+  "drag_pod_1": {
+   "d": {
+    "Comp_CD": [
+     0.000767997635
+    ],
+    "Comp_Cf": [
+     0.002969782633
+    ],
+    "Comp_FFOut": [
+     1.0
+    ],
+    "Comp_Lref": [
+     0.800390529679
+    ],
+    "Comp_Re": [
+     9314864.680225873
+    ],
+    "Comp_Swet": [
+     0.227406640418
+    ],
+    "Comp_f": [
+     0.000767997635
+    ],
+    "FC_Mach": [
+     0.499563574274
+    ],
+    "FC_Pres": [
+     101325.0
+    ],
+    "FC_Rho": [
+     1.224978126207
+    ],
+    "FC_Temp": [
+     288.15
+    ]
+   }
+  },
+  "ffw_6": {
+   "HOERNER": {
+    "Comp_CD": [
+     0.010077668566
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.120811487357
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.060466011394
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "DATCOM": {
+    "Comp_CD": [
+     0.010751801877
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.195786800801
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.064510811263
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.010460077747
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.16334201916
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.062760466483
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "KROO": {
+    "Comp_CD": [
+     0.010298727544
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.145397078834
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.061792365265
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.010082336598
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.121330653521
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.06049401959
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.009968575452
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.10867844152
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.059811452714
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "EDET_CONV": {
+    "Comp_CD": [
+     0.0107961435
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.200718358157
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.064776861002
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_WING": {
+    "Comp_CD": [
+     0.010824413769
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.203862502257
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.064946482615
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_4_SERIES_AF": {
+    "Comp_CD": [
+     0.009995147305
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.111633692279
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.071008398424
+    ],
+    "Comp_f": [
+     0.05997088383
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffw_9": {
+   "HOERNER": {
+    "Comp_CD": [
+     0.010711191798
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.183991588343
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.064267150789
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "DATCOM": {
+    "Comp_CD": [
+     0.011447761974
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.265410435944
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.068686571845
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.011305061466
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.249636635555
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.067830368796
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "KROO": {
+    "Comp_CD": [
+     0.011108769012
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.227938899344
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.066652614073
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.010734963239
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.186619231167
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.064409779435
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.010542363636
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.165329694499
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.063254181814
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "EDET_CONV": {
+    "Comp_CD": [
+     0.011841177962
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.308897774151
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.071047067772
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_WING": {
+    "Comp_CD": [
+     0.011911926707
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.316718184805
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.071471560239
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_4_SERIES_AF": {
+    "Comp_CD": [
+     0.010634878888
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.175556127079
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.145215730111
+    ],
+    "Comp_f": [
+     0.063809273329
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffw_12": {
+   "HOERNER": {
+    "Comp_CD": [
+     0.011415748265
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.252524665295
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.068494489589
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "DATCOM": {
+    "Comp_CD": [
+     0.012254462786
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.344547597148
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.073526776715
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.012257243163
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.344852657382
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.073543458977
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "KROO": {
+    "Comp_CD": [
+     0.012003782795
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.317043235268
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.072022696771
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.011491435277
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.260828969788
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.068948611662
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.011178024132
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.226441807348
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.06706814479
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "EDET_CONV": {
+    "Comp_CD": [
+     0.012911595056
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.416647503118
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.077469570334
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_WING": {
+    "Comp_CD": [
+     0.013148991217
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.442694376278
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.0788939473
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_4_SERIES_AF": {
+    "Comp_CD": [
+     0.011346096629
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.244882556386
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.235850181153
+    ],
+    "Comp_f": [
+     0.068076579776
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffw_15": {
+   "HOERNER": {
+    "Comp_CD": [
+     0.012230335615
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.330496335581
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.073382013687
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "DATCOM": {
+    "Comp_CD": [
+     0.013241162811
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.440460765322
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.079446976868
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.013382164738
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.455799882087
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.080292988426
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "KROO": {
+    "Comp_CD": [
+     0.012986051233
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.412708050144
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.077916307395
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.012416698794
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.3507701478
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.074500192765
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.011907897247
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.29541936959
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.071447383482
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "EDET_CONV": {
+    "Comp_CD": [
+     0.014065370934
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.530123544989
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.084392225607
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_WING": {
+    "Comp_CD": [
+     0.014580531331
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.586166080637
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.087483187985
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_4_SERIES_AF": {
+    "Comp_CD": [
+     0.012130277868
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.319611395925
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.340727037251
+    ],
+    "Comp_f": [
+     0.072781667208
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffw_18": {
+   "HOERNER": {
+    "Comp_CD": [
+     0.013206791618
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.423165673389
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.079240749708
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "DATCOM": {
+    "Comp_CD": [
+     0.014499751037
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.562495157447
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.086998506222
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.014766523385
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.59124258217
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.088599140309
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "KROO": {
+    "Comp_CD": [
+     0.01405842541
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.514937847395
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.084350552458
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.013596921259
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.465206096963
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.081581527556
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.012775086978
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.37664512224
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.076650521867
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "EDET_CONV": {
+    "Comp_CD": [
+     0.01541046061
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.660633345731
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.092462763659
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_WING": {
+    "Comp_CD": [
+     0.016253862357
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.751518433454
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.097523174139
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_4_SERIES_AF": {
+    "Comp_CD": [
+     0.012989461711
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.399746172832
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.458275188999
+    ],
+    "Comp_f": [
+     0.077936770265
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffw_21": {
+   "HOERNER": {
+    "Comp_CD": [
+     0.01441026105
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.536943380315
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.086461566299
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "DATCOM": {
+    "Comp_CD": [
+     0.016145802471
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.72204959661
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.096874814827
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.016519131359
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.761867429259
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.099114788154
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "KROO": {
+    "Comp_CD": [
+     0.015223876519
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.623720497355
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.091343259115
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.01514048134
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.614825886176
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.090842888038
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.013833805743
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.475460860003
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.083002834459
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "EDET_CONV": {
+    "Comp_CD": [
+     0.016991516149
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.812250185921
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.101949096894
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_WING": {
+    "Comp_CD": [
+     0.018218434464
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.943108605236
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.109310606786
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_4_SERIES_AF": {
+    "Comp_CD": [
+     0.013925844487
+    ],
+    "Comp_Cf": [
+     0.004469255631
+    ],
+    "Comp_FFOut": [
+     1.48527736069
+    ],
+    "Comp_Lref": [
+     1.0
+    ],
+    "Comp_Re": [
+     1000000.0
+    ],
+    "Comp_Swet": [
+     12.587226117794
+    ],
+    "Comp_f": [
+     0.08355506692
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffb_4": {
+   "HOERNER_STREAMBODY": {
+    "Comp_CD": [
+     0.005324531383
+    ],
+    "Comp_Cf": [
+     0.004320361416
+    ],
+    "Comp_FFOut": [
+     1.296394329416
+    ],
+    "Comp_Lref": [
+     1.200374941425
+    ],
+    "Comp_Re": [
+     1200374.9414245533
+    ],
+    "Comp_Swet": [
+     0.950657742301
+    ],
+    "Comp_f": [
+     0.005324531383
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.005478611298
+    ],
+    "Comp_Cf": [
+     0.004320361416
+    ],
+    "Comp_FFOut": [
+     1.333909053953
+    ],
+    "Comp_Lref": [
+     1.200374941425
+    ],
+    "Comp_Re": [
+     1200374.9414245533
+    ],
+    "Comp_Swet": [
+     0.950657742301
+    ],
+    "Comp_f": [
+     0.005478611298
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.00578628559
+    ],
+    "Comp_Cf": [
+     0.004320361416
+    ],
+    "Comp_FFOut": [
+     1.408820286482
+    ],
+    "Comp_Lref": [
+     1.200374941425
+    ],
+    "Comp_Re": [
+     1200374.9414245533
+    ],
+    "Comp_Swet": [
+     0.950657742301
+    ],
+    "Comp_f": [
+     0.00578628559
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.005431081264
+    ],
+    "Comp_Cf": [
+     0.004320361416
+    ],
+    "Comp_FFOut": [
+     1.322336642792
+    ],
+    "Comp_Lref": [
+     1.200374941425
+    ],
+    "Comp_Re": [
+     1200374.9414245533
+    ],
+    "Comp_Swet": [
+     0.950657742301
+    ],
+    "Comp_f": [
+     0.005431081264
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_FUSE": {
+    "Comp_CD": [
+     0.005177703452
+    ],
+    "Comp_Cf": [
+     0.004320361416
+    ],
+    "Comp_FFOut": [
+     1.260645287376
+    ],
+    "Comp_Lref": [
+     1.200374941425
+    ],
+    "Comp_Re": [
+     1200374.9414245533
+    ],
+    "Comp_Swet": [
+     0.950657742301
+    ],
+    "Comp_f": [
+     0.005177703452
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_FUSE": {
+    "Comp_CD": [
+     0.007989666068
+    ],
+    "Comp_Cf": [
+     0.004320361416
+    ],
+    "Comp_FFOut": [
+     1.945290024742
+    ],
+    "Comp_Lref": [
+     1.200374941425
+    ],
+    "Comp_Re": [
+     1200374.9414245533
+    ],
+    "Comp_Swet": [
+     0.950657742301
+    ],
+    "Comp_f": [
+     0.007989666068
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffb_6": {
+   "HOERNER_STREAMBODY": {
+    "Comp_CD": [
+     0.006366945232
+    ],
+    "Comp_Cf": [
+     0.004013648491
+    ],
+    "Comp_FFOut": [
+     1.13431538996
+    ],
+    "Comp_Lref": [
+     1.800249982641
+    ],
+    "Comp_Re": [
+     1800249.9826413
+    ],
+    "Comp_Swet": [
+     1.398485457453
+    ],
+    "Comp_f": [
+     0.006366945232
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.006551038645
+    ],
+    "Comp_Cf": [
+     0.004013648491
+    ],
+    "Comp_FFOut": [
+     1.167112906597
+    ],
+    "Comp_Lref": [
+     1.800249982641
+    ],
+    "Comp_Re": [
+     1800249.9826413
+    ],
+    "Comp_Swet": [
+     1.398485457453
+    ],
+    "Comp_f": [
+     0.006551038645
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.006779977966
+    ],
+    "Comp_Cf": [
+     0.004013648491
+    ],
+    "Comp_FFOut": [
+     1.207900032226
+    ],
+    "Comp_Lref": [
+     1.800249982641
+    ],
+    "Comp_Re": [
+     1800249.9826413
+    ],
+    "Comp_Swet": [
+     1.398485457453
+    ],
+    "Comp_f": [
+     0.006779977966
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.006494308143
+    ],
+    "Comp_Cf": [
+     0.004013648491
+    ],
+    "Comp_FFOut": [
+     1.157005974589
+    ],
+    "Comp_Lref": [
+     1.800249982641
+    ],
+    "Comp_Re": [
+     1800249.9826413
+    ],
+    "Comp_Swet": [
+     1.398485457453
+    ],
+    "Comp_f": [
+     0.006494308143
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_FUSE": {
+    "Comp_CD": [
+     0.006429128781
+    ],
+    "Comp_Cf": [
+     0.004013648491
+    ],
+    "Comp_FFOut": [
+     1.14539381993
+    ],
+    "Comp_Lref": [
+     1.800249982641
+    ],
+    "Comp_Re": [
+     1800249.9826413
+    ],
+    "Comp_Swet": [
+     1.398485457453
+    ],
+    "Comp_f": [
+     0.006429128781
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_FUSE": {
+    "Comp_CD": [
+     0.007253572501
+    ],
+    "Comp_Cf": [
+     0.004013648491
+    ],
+    "Comp_FFOut": [
+     1.292274178705
+    ],
+    "Comp_Lref": [
+     1.800249982641
+    ],
+    "Comp_Re": [
+     1800249.9826413
+    ],
+    "Comp_Swet": [
+     1.398485457453
+    ],
+    "Comp_f": [
+     0.007253572501
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffb_8": {
+   "HOERNER_STREAMBODY": {
+    "Comp_CD": [
+     0.007622097731
+    ],
+    "Comp_Cf": [
+     0.003814037988
+    ],
+    "Comp_FFOut": [
+     1.079885194506
+    ],
+    "Comp_Lref": [
+     2.400187492676
+    ],
+    "Comp_Re": [
+     2400187.4926763535
+    ],
+    "Comp_Swet": [
+     1.850597246944
+    ],
+    "Comp_f": [
+     0.007622097731
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.007796228734
+    ],
+    "Comp_Cf": [
+     0.003814037988
+    ],
+    "Comp_FFOut": [
+     1.104555764033
+    ],
+    "Comp_Lref": [
+     2.400187492676
+    ],
+    "Comp_Re": [
+     2400187.4926763535
+    ],
+    "Comp_Swet": [
+     1.850597246944
+    ],
+    "Comp_f": [
+     0.007796228734
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.007983232993
+    ],
+    "Comp_Cf": [
+     0.003814037988
+    ],
+    "Comp_FFOut": [
+     1.131050193462
+    ],
+    "Comp_Lref": [
+     2.400187492676
+    ],
+    "Comp_Re": [
+     2400187.4926763535
+    ],
+    "Comp_Swet": [
+     1.850597246944
+    ],
+    "Comp_f": [
+     0.007983232993
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.007774552423
+    ],
+    "Comp_Cf": [
+     0.003814037988
+    ],
+    "Comp_FFOut": [
+     1.101484703012
+    ],
+    "Comp_Lref": [
+     2.400187492676
+    ],
+    "Comp_Re": [
+     2400187.4926763535
+    ],
+    "Comp_Swet": [
+     1.850597246944
+    ],
+    "Comp_f": [
+     0.007774552423
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_FUSE": {
+    "Comp_CD": [
+     0.007731544056
+    ],
+    "Comp_Cf": [
+     0.003814037988
+    ],
+    "Comp_FFOut": [
+     1.095391354264
+    ],
+    "Comp_Lref": [
+     2.400187492676
+    ],
+    "Comp_Re": [
+     2400187.4926763535
+    ],
+    "Comp_Swet": [
+     1.850597246944
+    ],
+    "Comp_f": [
+     0.007731544056
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_FUSE": {
+    "Comp_CD": [
+     0.008025253422
+    ],
+    "Comp_Cf": [
+     0.003814037988
+    ],
+    "Comp_FFOut": [
+     1.137003572775
+    ],
+    "Comp_Lref": [
+     2.400187492676
+    ],
+    "Comp_Re": [
+     2400187.4926763535
+    ],
+    "Comp_Swet": [
+     1.850597246944
+    ],
+    "Comp_f": [
+     0.008025253422
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffb_10": {
+   "HOERNER_STREAMBODY": {
+    "Comp_CD": [
+     0.008914954859
+    ],
+    "Comp_Cf": [
+     0.003668563454
+    ],
+    "Comp_FFOut": [
+     1.054385614941
+    ],
+    "Comp_Lref": [
+     3.00014999625
+    ],
+    "Comp_Re": [
+     3000149.9962501875
+    ],
+    "Comp_Swet": [
+     2.304749030806
+    ],
+    "Comp_f": [
+     0.008914954859
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.009074955326
+    ],
+    "Comp_Cf": [
+     0.003668563454
+    ],
+    "Comp_FFOut": [
+     1.073309119701
+    ],
+    "Comp_Lref": [
+     3.00014999625
+    ],
+    "Comp_Re": [
+     3000149.9962501875
+    ],
+    "Comp_Swet": [
+     2.304749030806
+    ],
+    "Comp_f": [
+     0.009074955326
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.009235253121
+    ],
+    "Comp_Cf": [
+     0.003668563454
+    ],
+    "Comp_FFOut": [
+     1.092267789873
+    ],
+    "Comp_Lref": [
+     3.00014999625
+    ],
+    "Comp_Re": [
+     3000149.9962501875
+    ],
+    "Comp_Swet": [
+     2.304749030806
+    ],
+    "Comp_f": [
+     0.009235253121
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.009093261769
+    ],
+    "Comp_Cf": [
+     0.003668563454
+    ],
+    "Comp_FFOut": [
+     1.075474251281
+    ],
+    "Comp_Lref": [
+     3.00014999625
+    ],
+    "Comp_Re": [
+     3000149.9962501875
+    ],
+    "Comp_Swet": [
+     2.304749030806
+    ],
+    "Comp_f": [
+     0.009093261769
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_FUSE": {
+    "Comp_CD": [
+     0.009035279062
+    ],
+    "Comp_Cf": [
+     0.003668563454
+    ],
+    "Comp_FFOut": [
+     1.068616546031
+    ],
+    "Comp_Lref": [
+     3.00014999625
+    ],
+    "Comp_Re": [
+     3000149.9962501875
+    ],
+    "Comp_Swet": [
+     2.304749030806
+    ],
+    "Comp_f": [
+     0.009035279062
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_FUSE": {
+    "Comp_CD": [
+     0.009173112967
+    ],
+    "Comp_Cf": [
+     0.003668563454
+    ],
+    "Comp_FFOut": [
+     1.084918376926
+    ],
+    "Comp_Lref": [
+     3.00014999625
+    ],
+    "Comp_Re": [
+     3000149.9962501875
+    ],
+    "Comp_Swet": [
+     2.304749030806
+    ],
+    "Comp_f": [
+     0.009173112967
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  },
+  "ffb_12": {
+   "HOERNER_STREAMBODY": {
+    "Comp_CD": [
+     0.010206357236
+    ],
+    "Comp_Cf": [
+     0.003555352519
+    ],
+    "Comp_FFOut": [
+     1.040101409379
+    ],
+    "Comp_Lref": [
+     3.60012499783
+    ],
+    "Comp_Re": [
+     3600124.9978299364
+    ],
+    "Comp_Swet": [
+     2.760021162596
+    ],
+    "Comp_f": [
+     0.010206357236
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "TORENBEEK": {
+    "Comp_CD": [
+     0.010353328668
+    ],
+    "Comp_Cf": [
+     0.003555352519
+    ],
+    "Comp_FFOut": [
+     1.055078858304
+    ],
+    "Comp_Lref": [
+     3.60012499783
+    ],
+    "Comp_Re": [
+     3600124.9978299364
+    ],
+    "Comp_Swet": [
+     2.760021162596
+    ],
+    "Comp_f": [
+     0.010353328668
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SHEVELL": {
+    "Comp_CD": [
+     0.010494856233
+    ],
+    "Comp_Cf": [
+     0.003555352519
+    ],
+    "Comp_FFOut": [
+     1.069501537839
+    ],
+    "Comp_Lref": [
+     3.60012499783
+    ],
+    "Comp_Re": [
+     3600124.9978299364
+    ],
+    "Comp_Swet": [
+     2.760021162596
+    ],
+    "Comp_f": [
+     0.010494856233
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "COVERT": {
+    "Comp_CD": [
+     0.010410489628
+    ],
+    "Comp_Cf": [
+     0.003555352519
+    ],
+    "Comp_FFOut": [
+     1.060903972337
+    ],
+    "Comp_Lref": [
+     3.60012499783
+    ],
+    "Comp_Re": [
+     3600124.9978299364
+    ],
+    "Comp_Swet": [
+     2.760021162596
+    ],
+    "Comp_f": [
+     0.010410489628
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "JENKINSON_FUSE": {
+    "Comp_CD": [
+     0.010326679581
+    ],
+    "Comp_Cf": [
+     0.003555352519
+    ],
+    "Comp_FFOut": [
+     1.052363124083
+    ],
+    "Comp_Lref": [
+     3.60012499783
+    ],
+    "Comp_Re": [
+     3600124.9978299364
+    ],
+    "Comp_Swet": [
+     2.760021162596
+    ],
+    "Comp_f": [
+     0.010326679581
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   },
+   "SCHEMENSKY_FUSE": {
+    "Comp_CD": [
+     0.010447585472
+    ],
+    "Comp_Cf": [
+     0.003555352519
+    ],
+    "Comp_FFOut": [
+     1.06468430633
+    ],
+    "Comp_Lref": [
+     3.60012499783
+    ],
+    "Comp_Re": [
+     3600124.9978299364
+    ],
+    "Comp_Swet": [
+     2.760021162596
+    ],
+    "Comp_f": [
+     0.010447585472
+    ],
+    "FC_Mach": [
+     0.06
+    ],
+    "FC_Pres": [
+     972.493805860704
+    ],
+    "FC_Rho": [
+     0.00126641259
+    ],
+    "FC_Temp": [
+     0.0
+    ]
+   }
+  }
+ }
+}

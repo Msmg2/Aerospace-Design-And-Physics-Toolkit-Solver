@@ -1,0 +1,647 @@
+﻿part,parameter,value,unit,source,description
+"# ADAPTS parameter sheet: one row per input. Columns: part, parameter, value, unit (blank = the unit of ADAPTS), source, description (not read)."
+"# Example: X-UAV Talon Pro (1.35 m V-tail foam plane) with the RC Hyderabad ""Plane plus VTOL extension"" kit (rchyderabad.com/plane-vtol-ready-diy-pack.html): two extension panels (span 1.8 m), two 500 mm carbon booms, four lift motors and a pusher."
+"# Published: span 1.35 m (1.8 m with the kit), length 828 mm, kit 400 g (the 1.35 m plane), MTOW 3-4 kg, CG 65 mm behind the wing root leading edge; Emax ECO II 2807 1300KV lift motors with 8 in three-blade props; Tarot 4008 330KV pusher with a 15 in prop; 6S 5000-10000 mAh. Not published, assumed here: the prop pitches 4.5 and 5.5 in, the payload 0.2 kg, the 6S 5000 mAh pack of the range, EPO foam."
+"# The spec part, and below it the design worked out by hand on 2026-12-29 with every value typed: reading the sheet gives that design (2.33 kg, CG x 0.340 m, static margin 12 %, hover at about 8,880 rpm). The spec-only example shows what ADAPTS estimates from the same spec rows."
+"# Estimated by hand (not published): the chords 0.27 / 0.18 m (from the 30 dm2 of the 1.3 m Mini Talon), the extension width 0.225 m each side, the V-tail (from a photo), the blade angles from the helix angle, the rpm, every part mass but the kit and the motors, the Small prop airfoil and the extra drag area 0.010 m2."
+# Spec part: what is published. The rows below marked estimated or spec are worked out from it again when the sheet is read; write typed in their source to keep a value.
+spec,layout,quadplane,,spec,Layout: quadplane (lift rotors + propeller) or fixed_wing (needed)
+spec,span,1.8,m,spec,"Wing span, tip to tip (needed)"
+spec,length,828,mm,spec,"Fuselage length, nose to tail"
+spec,tail,v_tail,,spec,"Tail: conventional, t_tail, v_tail, inverted_v, twin_fin or none (blank: conventional)"
+spec,material,epo_foam,,spec,"Airframe material: epo_foam, epp_foam, balsa or composite (blank: epo_foam)"
+spec,payload_mass,0.2,kg,spec,Payload mass (blank: none)
+spec,mtow,3.5,kg,spec,"Maximum take-off mass, only compared with the estimate"
+spec,cg,65,mm,spec,CG behind the wing root leading edge (blank: 10 % static margin)
+spec,lift_count,4,,spec,"Lift rotors: 4, 6 or 8 (quadplane; blank: 4)"
+spec,lift_prop,8x4.5,in,spec,"Lift propeller diameter x pitch, e.g. 8x4.5"
+spec,lift_blades,3,,spec,Lift propeller blades (blank: 2)
+spec,lift_motor,2807 1300KV,,spec,"Lift motor stator size and KV, e.g. 2807 1300KV"
+spec,boom_length,500,mm,spec,"Length of a boom, front to rear lift rotor (blank: root chord + propeller)"
+spec,prop,15x5.5,in,spec,"Cruise propeller diameter x pitch, e.g. 15x5.5"
+spec,prop_blades,2,,spec,Cruise propeller blades (blank: 2)
+spec,prop_motor,4008 330KV,,spec,"Cruise motor stator size and KV, e.g. 4008 330KV"
+spec,pusher,yes,,spec,"Pusher propeller at the tail (blank: yes for a quadplane, no for a fixed wing)"
+spec,battery,6S 5000mAh,,spec,"Battery cells and capacity, e.g. 6S 5000mAh"
+spec,cruise_altitude,120,m,spec,Cruise altitude (blank: 120 m)
+# Aircraft and main body (the frame is used when design = multicopter)
+aircraft,design,fixed_wing,,typed,Main body: fixed_wing (the fuselage) or multicopter (the frame)
+fuselage,x,0.0,m,typed,x
+fuselage,y,0.0,m,typed,y
+fuselage,z,0.0,m,typed,z
+fuselage,rx,0.0,deg,typed,X rotation
+fuselage,ry,0.0,deg,typed,Y rotation
+fuselage,rz,0.0,deg,typed,Z rotation
+fuselage,L,0.828,m,typed,Length L
+fuselage,D,0.13,m,typed,Max diameter D
+fuselage,Ln,0.16,m,typed,Nose length Ln
+fuselage,Lt,0.42,m,typed,Tail cone length Lt
+fuselage,lmb_t,0.3,,typed,Tail end dia. / D
+fuselage,nose,parabolic,,typed,"Nose shape (parabolic, conical)"
+fuselage,N,8,,typed,Frames N
+fuselage,rho_sk,1600.0,kg/m³,typed,Skin density (used when the skin has no material)
+fuselage,t,0.0008,m,typed,Skin thickness
+fuselage,rho_fr,1600.0,kg/m³,typed,Frame density (used when the frames have no material)
+fuselage,t_fr,0.003,m,typed,Frame thickness
+fuselage,h_fr,0.02,m,typed,Frame depth
+fuselage,n_long,4,,typed,Longerons
+fuselage,rho_l,1600.0,kg/m³,typed,Longeron density (used when the longerons have no material)
+fuselage,A_l,4e-05,m²,typed,Longeron area
+fuselage,mat_sk,Carbon/epoxy woven,,typed,Skin material (none = the density above)
+fuselage,mat_fr,Carbon/epoxy woven,,typed,Frame material (none = the density above)
+fuselage,mat_l,Carbon/epoxy woven,,typed,Longeron material (none = the density above)
+fuselage,weight_model,none,,typed,Own weight model (none = the global one)
+fuselage,areal_density,none,kg/m²,typed,Own areal density (none = the global one)
+frame,x,1.2,m,typed,x
+frame,y,0.0,m,typed,y
+frame,z,0.1,m,typed,z
+frame,rx,0.0,deg,typed,X rotation
+frame,ry,0.0,deg,typed,Y rotation
+frame,rz,0.0,deg,typed,Z rotation
+frame,layout,even,,typed,"Layout (even, h, custom)"
+frame,n_arms,4,,typed,Evenly spaced: arms
+frame,angle0,45.0,deg,typed,"First arm, from the nose"
+frame,arm_length,1.0,m,typed,"Arm length, hub to motor"
+frame,h_length,1.6,m,typed,H-frame: rail length
+frame,h_width,1.6,m,typed,H-frame: rail spacing
+frame,arms,"45.0, 1.0; 135.0, 1.0; 225.0, 1.0; 315.0, 1.0",,typed,"Custom layout: arms as angle from the nose [deg], length [m]; ..."
+frame,coaxial,no,,typed,Coaxial: two rotors per arm
+frame,rotor_dz,0.08,m,typed,Rotor plane above the arm
+frame,arm_section,round,,typed,"Arm section (round, square)"
+frame,arm_d,0.04,m,typed,Arm outer diameter / side
+frame,arm_t,0.002,m,typed,Arm wall thickness
+frame,rho_arm,1600.0,kg/m³,typed,Arm density (used when the arms have no material)
+frame,E_arm,70000000000.0,Pa,typed,Arm modulus (used when the arms have no material)
+frame,sigma_arm,600000000.0,Pa,typed,Arm strength (used when the arms have no material)
+frame,hub_d,0.4,m,typed,Plate diameter (H: length)
+frame,plate_t,0.003,m,typed,Plate thickness
+frame,rho_plate,1600.0,kg/m³,typed,Plate density (used when the plates have no material)
+frame,stack_h,0.06,m,typed,Plate spacing
+frame,n_standoff,8,,typed,Standoffs
+frame,standoff_d,0.008,m,typed,Standoff diameter
+frame,rho_standoff,2700.0,kg/m³,typed,Standoff density (used when the standoffs have no material)
+frame,mount_mass,0.08,kg,typed,"Motor mount mass, each"
+frame,safety,1.5,,typed,Safety factor (ultimate)
+frame,resonance,0.15,,typed,Resonance band (0.15 = ±15 %)
+frame,mat_arm,Carbon/epoxy woven,,typed,Arm material (none = the values above)
+frame,mat_plate,Carbon/epoxy woven,,typed,Plate material (none = the density above)
+frame,mat_standoff,Aluminium 6061-T6,,typed,Standoff material (none = the density above)
+structure,rho_sk,1600.0,kg/m³,typed,Skin density (used when the skin has no material)
+structure,t,0.001,m,typed,Skin thickness
+structure,Pc,2.1,,typed,Perimeter / chord
+structure,rho_rib,1600.0,kg/m³,typed,Rib density (used when the ribs have no material)
+structure,t_rib,0.002,m,typed,Rib thickness
+structure,rho_s,2700.0,kg/m³,typed,Strut density (used when the struts have no material)
+structure,t_strut,0.005,m,typed,Strut side
+structure,rho_beam,2700.0,kg/m³,typed,Beam density (used when the beam has no material)
+structure,Ac,0.001,,typed,Beam area / chord²
+structure,mat_sk,Carbon/epoxy woven,,typed,Skin material (none = the density above)
+structure,mat_rib,Carbon/epoxy woven,,typed,Rib material (none = the density above)
+structure,mat_s,Aluminium 6061-T6,,typed,Strut material (none = the density above)
+structure,mat_beam,Aluminium 6061-T6,,typed,Beam material (none = the density above)
+# Wing-like surfaces
+surface: wing,include,yes,,typed,Included in the analyses
+surface: wing,symmetric,yes,,typed,Mirror image on the other side
+surface: wing,parent,none,,typed,Placed in the axes of (none = the aircraft frame; body = the main body)
+surface: wing,role,wing,,typed,"Role (wing, htail, vtail, other)"
+surface: wing,x,0.28,m,typed,x
+surface: wing,y,0.0,m,typed,y
+surface: wing,z,0.055,m,typed,z
+surface: wing,rx,0.0,deg,typed,X rotation
+surface: wing,ry,2.0,deg,typed,Y rotation
+surface: wing,rz,0.0,deg,typed,Z rotation
+surface: wing,span,0.2825,m,typed,"Span, one side (first section)"
+surface: wing,c_root,0.27,m,typed,Root chord
+surface: wing,c_tip,0.27,m,typed,Tip chord (first section)
+surface: wing,sweep,0.0,deg,typed,LE sweep (first section)
+surface: wing,dihedral,0.0,deg,typed,Dihedral (first section)
+surface: wing,twist,0.0,deg,typed,Tip twist (first section)
+surface: wing,N,4,,typed,Ribs (first section)
+surface: wing,eta,none,,typed,Dynamic pressure ratio η (none = automatic)
+surface: wing,airfoil_name,Clark Y,,typed,Airfoil of the design's list (none = the own parameters airfoil.*)
+surface: wing,control.cf,0.22,,typed,Control surface: control chord / surface chord
+surface: wing,control.span0,0.44,,typed,Control surface: starts at (fraction of the span)
+surface: wing,control.span1,0.96,,typed,Control surface: ends at (fraction of the span)
+surface: wing,control.d_max,20.0,deg,typed,"Control surface: largest deflection, each way"
+surface: wing,structure,none,,typed,"Own structure: none (the default structure), or its structure.* rows"
+surface: wing,aero_model,none,,typed,Own aerodynamics model (none = the global one)
+surface: wing,weight_model,none,,typed,Own weight model (none = the global one)
+surface: wing,areal_density,none,kg/m²,typed,Own areal density (none = the global one)
+surface: wing,added section 1.span,0.6175,m,typed,Added section 1: Span
+surface: wing,added section 1.c_tip,0.18,m,typed,Added section 1: Tip chord
+surface: wing,added section 1.sweep,5.0,deg,typed,Added section 1: LE sweep
+surface: wing,added section 1.dihedral,2.0,deg,typed,Added section 1: Dihedral
+surface: wing,added section 1.twist,0.0,deg,typed,Added section 1: Tip twist
+surface: wing,added section 1.N,8,,typed,Added section 1: Ribs
+surface: wing,airfoil.a0,6.283185307179586,1/rad,typed,Own airfoil: Lift slope a0
+surface: wing,airfoil.alpha_L0,-2.0,deg,typed,Own airfoil: Zero-lift angle
+surface: wing,airfoil.Cm0,-0.05,,typed,Own airfoil: Cm0 (quarter chord)
+surface: wing,airfoil.Cl_max,1.4,,typed,Own airfoil: Cl_max
+surface: wing,airfoil.tc,0.12,,typed,Own airfoil: Thickness t/c
+surface: wing,airfoil.x_tc,0.3,,typed,Own airfoil: Max thickness at x/c
+surface: v-tail,include,yes,,typed,Included in the analyses
+surface: v-tail,symmetric,yes,,typed,Mirror image on the other side
+surface: v-tail,parent,none,,typed,Placed in the axes of (none = the aircraft frame; body = the main body)
+surface: v-tail,role,htail,,typed,"Role (wing, htail, vtail, other)"
+surface: v-tail,x,0.6,m,typed,x
+surface: v-tail,y,0.0,m,typed,y
+surface: v-tail,z,0.02,m,typed,z
+surface: v-tail,rx,0.0,deg,typed,X rotation
+surface: v-tail,ry,0.0,deg,typed,Y rotation
+surface: v-tail,rz,0.0,deg,typed,Z rotation
+surface: v-tail,span,0.27,m,typed,"Span, one side (first section)"
+surface: v-tail,c_root,0.2,m,typed,Root chord
+surface: v-tail,c_tip,0.12,m,typed,Tip chord (first section)
+surface: v-tail,sweep,25.0,deg,typed,LE sweep (first section)
+surface: v-tail,dihedral,40.0,deg,typed,Dihedral (first section)
+surface: v-tail,twist,0.0,deg,typed,Tip twist (first section)
+surface: v-tail,N,4,,typed,Ribs (first section)
+surface: v-tail,eta,none,,typed,Dynamic pressure ratio η (none = automatic)
+surface: v-tail,airfoil_name,NACA 0009,,typed,Airfoil of the design's list (none = the own parameters airfoil.*)
+surface: v-tail,control.cf,0.35,,typed,Control surface: control chord / surface chord
+surface: v-tail,control.span0,0.15,,typed,Control surface: starts at (fraction of the span)
+surface: v-tail,control.span1,0.95,,typed,Control surface: ends at (fraction of the span)
+surface: v-tail,control.d_max,25.0,deg,typed,"Control surface: largest deflection, each way"
+surface: v-tail,structure,none,,typed,"Own structure: none (the default structure), or its structure.* rows"
+surface: v-tail,aero_model,none,,typed,Own aerodynamics model (none = the global one)
+surface: v-tail,weight_model,areal,,typed,Own weight model (none = the global one)
+surface: v-tail,areal_density,0.46,kg/m²,typed,Own areal density (none = the global one)
+surface: v-tail,airfoil.a0,6.283185307179586,1/rad,typed,Own airfoil: Lift slope a0
+surface: v-tail,airfoil.alpha_L0,0.0,deg,typed,Own airfoil: Zero-lift angle
+surface: v-tail,airfoil.Cm0,0.0,,typed,Own airfoil: Cm0 (quarter chord)
+surface: v-tail,airfoil.Cl_max,1.2,,typed,Own airfoil: Cl_max
+surface: v-tail,airfoil.tc,0.1,,typed,Own airfoil: Thickness t/c
+surface: v-tail,airfoil.x_tc,0.3,,typed,Own airfoil: Max thickness at x/c
+# Bodies of revolution
+body: boom,include,yes,,typed,Included in the analyses
+body: boom,symmetric,yes,,typed,Mirror image on the other side
+body: boom,parent,none,,typed,Placed in the axes of (none = the aircraft frame; body = the main body)
+body: boom,x,0.09,m,typed,x
+body: boom,y,0.27,m,typed,y
+body: boom,z,0.06,m,typed,z
+body: boom,rx,0.0,deg,typed,X rotation
+body: boom,ry,0.0,deg,typed,Y rotation
+body: boom,rz,0.0,deg,typed,Z rotation
+body: boom,L,0.5,m,typed,Length L
+body: boom,D,0.012,m,typed,Max diameter D
+body: boom,Ln,0.005,m,typed,Nose length Ln
+body: boom,Lt,0.005,m,typed,Tail cone length Lt
+body: boom,lmb_t,1.0,,typed,Tail end dia. / D
+body: boom,nose,conical,,typed,"Nose shape (parabolic, conical)"
+body: boom,N,3,,typed,Frames N
+body: boom,rho_sk,1600.0,kg/m³,typed,Skin density (used when the skin has no material)
+body: boom,t,0.001,m,typed,Skin thickness
+body: boom,rho_fr,1600.0,kg/m³,typed,Frame density (used when the frames have no material)
+body: boom,t_fr,0.002,m,typed,Frame thickness
+body: boom,h_fr,0.01,m,typed,Frame depth
+body: boom,n_long,0,,typed,Longerons
+body: boom,rho_l,1600.0,kg/m³,typed,Longeron density (used when the longerons have no material)
+body: boom,A_l,2e-05,m²,typed,Longeron area
+body: boom,mat_sk,none,,typed,Skin material (none = the density above)
+body: boom,mat_fr,none,,typed,Frame material (none = the density above)
+body: boom,mat_l,none,,typed,Longeron material (none = the density above)
+body: boom,weight_model,areal,,typed,Own weight model (none = the global one)
+body: boom,areal_density,1.5,kg/m²,typed,Own areal density (none = the global one)
+# Rotor groups
+rotor: lift,include,yes,,typed,Included in the analyses
+rotor: lift,symmetric,yes,,typed,Mirror image on the other side
+rotor: lift,parent,none,,typed,Placed in the axes of (none = the aircraft frame; body = the main body)
+rotor: lift,role,lift,,typed,"Role (lift, propulsion)"
+rotor: lift,rx,0.0,deg,typed,"Thrust axis: X rotation (0, 0, 0 = thrust up)"
+rotor: lift,ry,0.0,deg,typed,Thrust axis: Y rotation (-90 = thrust forward)
+rotor: lift,rz,0.0,deg,typed,Thrust axis: Z rotation
+rotor: lift,positions,"0.075, 0.27, 0.085; 0.605, 0.27, 0.085",m,typed,"Positions x, y, z; x, y, z; ... (a symmetric group lists one side)"
+rotor: lift,R,0.1016,m,typed,Radius R
+rotor: lift,rcut,0.015,m,typed,Root cutout
+rotor: lift,N,3,,typed,Blades N
+rotor: lift,c,0.017,m,typed,Chord at root cutout
+rotor: lift,tap,0.5,,typed,Taper c_tip/c_root
+rotor: lift,twist,-15.8,deg,typed,Twist root to tip
+rotor: lift,rpm,8900.0,rpm,typed,Speed
+rotor: lift,theta,25.2,deg,typed,Collective at root
+rotor: lift,mass,0.077,kg,typed,"Mass each, with motor"
+rotor: lift,P_max,500.0,W,typed,Maximum shaft power each (none = no limit)
+rotor: lift,airfoil_name,Small prop,,typed,Airfoil of the design's list (none = the own parameters airfoil.*)
+rotor: lift,rotor_model,none,,typed,Own rotor model (none = the global one)
+rotor: lift,inflow_model,none,,typed,Own simulator inflow model (none = the global one)
+rotor: lift,wake_model,none,,typed,Own wake model (none = the global one)
+rotor: lift,spin,none,,typed,"Turning direction at each position: 1 counter-clockwise, -1 clockwise, none automatic (none alone = all automatic)"
+rotor: lift,hover_control,rpm,,typed,"Hover: trimmed and controlled with (collective, rpm)"
+rotor: lift,rpm_max,17000.0,rpm,typed,Highest speed (none = not known)
+rotor: lift,lock,none,,typed,Lock number γ (none = simulator)
+rotor: lift,nu_beta,none,,typed,Flap frequency ν_β (none = simulator)
+rotor: lift,airfoil.a0,5.73,1/rad,typed,Own airfoil: Lift slope a0
+rotor: lift,airfoil.alpha_L0,-2.0,deg,typed,Own airfoil: Zero-lift angle
+rotor: lift,airfoil.Cl_max,1.3,,typed,Own airfoil: Cl_max
+rotor: lift,airfoil.Cd0,0.011,,typed,Own airfoil: Cd0
+rotor: lift,airfoil.Cd1,0.0,1/rad,typed,Own airfoil: Cd1
+rotor: lift,airfoil.Cd2,0.6,1/rad²,typed,Own airfoil: Cd2
+rotor: prop,include,yes,,typed,Included in the analyses
+rotor: prop,symmetric,yes,,typed,Mirror image on the other side
+rotor: prop,parent,none,,typed,Placed in the axes of (none = the aircraft frame; body = the main body)
+rotor: prop,role,propulsion,,typed,"Role (lift, propulsion)"
+rotor: prop,rx,0.0,deg,typed,"Thrust axis: X rotation (0, 0, 0 = thrust up)"
+rotor: prop,ry,-90.0,deg,typed,Thrust axis: Y rotation (-90 = thrust forward)
+rotor: prop,rz,0.0,deg,typed,Thrust axis: Z rotation
+rotor: prop,positions,"0.87, 0.0, 0.0",m,typed,"Positions x, y, z; x, y, z; ... (a symmetric group lists one side)"
+rotor: prop,R,0.1905,m,typed,Radius R
+rotor: prop,rcut,0.025,m,typed,Root cutout
+rotor: prop,N,2,,typed,Blades N
+rotor: prop,c,0.03,m,typed,Chord at root cutout
+rotor: prop,tap,0.5,,typed,Taper c_tip/c_root
+rotor: prop,twist,-10.9,deg,typed,Twist root to tip
+rotor: prop,rpm,5400.0,rpm,typed,Speed
+rotor: prop,theta,17.0,deg,typed,Collective at root
+rotor: prop,mass,0.105,kg,typed,"Mass each, with motor"
+rotor: prop,P_max,240.0,W,typed,Maximum shaft power each (none = no limit)
+rotor: prop,airfoil_name,Small prop,,typed,Airfoil of the design's list (none = the own parameters airfoil.*)
+rotor: prop,rotor_model,none,,typed,Own rotor model (none = the global one)
+rotor: prop,inflow_model,none,,typed,Own simulator inflow model (none = the global one)
+rotor: prop,wake_model,none,,typed,Own wake model (none = the global one)
+rotor: prop,spin,none,,typed,"Turning direction at each position: 1 counter-clockwise, -1 clockwise, none automatic (none alone = all automatic)"
+rotor: prop,hover_control,collective,,typed,"Hover: trimmed and controlled with (collective, rpm)"
+rotor: prop,rpm_max,none,rpm,typed,Highest speed (none = not known)
+rotor: prop,lock,none,,typed,Lock number γ (none = simulator)
+rotor: prop,nu_beta,none,,typed,Flap frequency ν_β (none = simulator)
+rotor: prop,airfoil.a0,5.73,1/rad,typed,Own airfoil: Lift slope a0
+rotor: prop,airfoil.alpha_L0,-2.0,deg,typed,Own airfoil: Zero-lift angle
+rotor: prop,airfoil.Cl_max,1.3,,typed,Own airfoil: Cl_max
+rotor: prop,airfoil.Cd0,0.011,,typed,Own airfoil: Cd0
+rotor: prop,airfoil.Cd1,0.0,1/rad,typed,Own airfoil: Cd1
+rotor: prop,airfoil.Cd2,0.6,1/rad²,typed,Own airfoil: Cd2
+"# Point masses, moments of inertia, loading cases"
+point mass: battery,mass,0.75,kg,typed,Mass
+point mass: battery,position,"0.231, 0.0, -0.01",m,typed,"Position x, y, z"
+point mass: battery,useful,yes,,typed,"Useful load (battery, payload)"
+point mass: payload,mass,0.2,kg,typed,Mass
+point mass: payload,position,"0.08, 0.0, 0.0",m,typed,"Position x, y, z"
+point mass: payload,useful,yes,,typed,"Useful load (battery, payload)"
+point mass: avionics,mass,0.15,kg,typed,Mass
+point mass: avionics,position,"0.4, 0.0, 0.03",m,typed,"Position x, y, z"
+point mass: avionics,useful,no,,typed,"Useful load (battery, payload)"
+point mass: lift ESCs + wiring,mass,0.08,kg,typed,Mass
+point mass: lift ESCs + wiring,position,"0.34, 0.0, 0.0",m,typed,"Position x, y, z"
+point mass: lift ESCs + wiring,useful,no,,typed,"Useful load (battery, payload)"
+point mass: pusher ESC,mass,0.06,kg,typed,Mass
+point mass: pusher ESC,position,"0.55, 0.0, 0.0",m,typed,"Position x, y, z"
+point mass: pusher ESC,useful,no,,typed,"Useful load (battery, payload)"
+point mass: servos,mass,0.07,kg,typed,Mass
+point mass: servos,position,"0.47, 0.0, 0.03",m,typed,"Position x, y, z"
+point mass: servos,useful,no,,typed,"Useful load (battery, payload)"
+inertia,Ixx,none,kg m²,typed,"Ixx, roll (none = computed)"
+inertia,Iyy,none,kg m²,typed,"Iyy, pitch (none = computed)"
+inertia,Izz,none,kg m²,typed,"Izz, yaw (none = computed)"
+inertia,Ixz,none,kg m²,typed,"Ixz, product (none = computed)"
+loading case 1,case,No payload,,typed,Name of the loading case (rows with one name belong together)
+loading case 1,item,payload,,typed,Point mass it changes
+loading case 1,present,no,,typed,The point mass is there
+loading case 1,x,none,m,typed,Moved to x (none = where it is)
+loading case 2,case,Battery 3 cm aft,,typed,Name of the loading case (rows with one name belong together)
+loading case 2,item,battery,,typed,Point mass it changes
+loading case 2,present,yes,,typed,The point mass is there
+loading case 2,x,0.261,m,typed,Moved to x (none = where it is)
+# Materials and airfoils of the design
+material: Carbon/epoxy woven,rho,1600.0,kg/m³,typed,Density
+material: Carbon/epoxy woven,E,70000000000.0,Pa,typed,Young's modulus (none = not known)
+material: Carbon/epoxy woven,sigma,600000000.0,Pa,typed,Design strength (none = not known)
+material: Carbon/epoxy woven,kind,composite,,typed,"Kind (composite, metal, wood, foam, plastic, other)"
+material: Carbon/epoxy woven,note,"0/90 fabric laminate, along the fibres",,typed,Note
+material: Aluminium 6061-T6,rho,2700.0,kg/m³,typed,Density
+material: Aluminium 6061-T6,E,68900000000.0,Pa,typed,Young's modulus (none = not known)
+material: Aluminium 6061-T6,sigma,276000000.0,Pa,typed,Design strength (none = not known)
+material: Aluminium 6061-T6,kind,metal,,typed,"Kind (composite, metal, wood, foam, plastic, other)"
+material: Aluminium 6061-T6,note,strength = yield,,typed,Note
+airfoil: Wing airfoil,kind,simple,,typed,Kind: simple (parameters) or table (polars)
+airfoil: Wing airfoil,note,cambered 12 % section of the main wing,,typed,Note
+airfoil: Wing airfoil,a0,6.283185307179586,1/rad,typed,Lift slope a0
+airfoil: Wing airfoil,alpha_L0,-2.0,deg,typed,Zero-lift angle
+airfoil: Wing airfoil,Cm0,-0.05,,typed,Cm0 (quarter chord)
+airfoil: Wing airfoil,Cl_max,1.4,,typed,Cl_max
+airfoil: Wing airfoil,tc,0.12,,typed,Thickness t/c
+airfoil: Wing airfoil,x_tc,0.3,,typed,Max thickness at x/c
+airfoil: Wing airfoil,Cd0,0.01,,typed,Cd0 (rotors)
+airfoil: Wing airfoil,Cd1,0.0,1/rad,typed,Cd1 (rotors)
+airfoil: Wing airfoil,Cd2,0.5,1/rad²,typed,Cd2 (rotors)
+airfoil: Tail airfoil,kind,simple,,typed,Kind: simple (parameters) or table (polars)
+airfoil: Tail airfoil,note,symmetric 10 % section of the tail surfaces,,typed,Note
+airfoil: Tail airfoil,a0,6.283185307179586,1/rad,typed,Lift slope a0
+airfoil: Tail airfoil,alpha_L0,0.0,deg,typed,Zero-lift angle
+airfoil: Tail airfoil,Cm0,0.0,,typed,Cm0 (quarter chord)
+airfoil: Tail airfoil,Cl_max,1.2,,typed,Cl_max
+airfoil: Tail airfoil,tc,0.1,,typed,Thickness t/c
+airfoil: Tail airfoil,x_tc,0.3,,typed,Max thickness at x/c
+airfoil: Tail airfoil,Cd0,0.01,,typed,Cd0 (rotors)
+airfoil: Tail airfoil,Cd1,0.0,1/rad,typed,Cd1 (rotors)
+airfoil: Tail airfoil,Cd2,0.5,1/rad²,typed,Cd2 (rotors)
+airfoil: Blade airfoil,kind,simple,,typed,Kind: simple (parameters) or table (polars)
+airfoil: Blade airfoil,note,blade section of the lift rotors and the propeller,,typed,Note
+airfoil: Blade airfoil,a0,5.73,1/rad,typed,Lift slope a0
+airfoil: Blade airfoil,alpha_L0,-2.0,deg,typed,Zero-lift angle
+airfoil: Blade airfoil,Cm0,0.0,,typed,Cm0 (quarter chord)
+airfoil: Blade airfoil,Cl_max,1.3,,typed,Cl_max
+airfoil: Blade airfoil,tc,0.12,,typed,Thickness t/c
+airfoil: Blade airfoil,x_tc,0.3,,typed,Max thickness at x/c
+airfoil: Blade airfoil,Cd0,0.011,,typed,Cd0 (rotors)
+airfoil: Blade airfoil,Cd1,0.0,1/rad,typed,Cd1 (rotors)
+airfoil: Blade airfoil,Cd2,0.6,1/rad²,typed,Cd2 (rotors)
+airfoil: Clark Y,kind,simple,,typed,Kind: simple (parameters) or table (polars)
+airfoil: Clark Y,note,typical values for Re around 5e5 to 1e6; load polars for your own Reynolds numbers,,typed,Note
+airfoil: Clark Y,a0,6.1,1/rad,typed,Lift slope a0
+airfoil: Clark Y,alpha_L0,-3.5,deg,typed,Zero-lift angle
+airfoil: Clark Y,Cm0,-0.08,,typed,Cm0 (quarter chord)
+airfoil: Clark Y,Cl_max,1.4,,typed,Cl_max
+airfoil: Clark Y,tc,0.117,,typed,Thickness t/c
+airfoil: Clark Y,x_tc,0.28,,typed,Max thickness at x/c
+airfoil: Clark Y,Cd0,0.009,,typed,Cd0 (rotors)
+airfoil: Clark Y,Cd1,0.0,1/rad,typed,Cd1 (rotors)
+airfoil: Clark Y,Cd2,0.5,1/rad²,typed,Cd2 (rotors)
+airfoil: NACA 0009,kind,simple,,typed,Kind: simple (parameters) or table (polars)
+airfoil: NACA 0009,note,typical values for Re around 5e5 to 1e6; load polars for your own Reynolds numbers,,typed,Note
+airfoil: NACA 0009,a0,6.2,1/rad,typed,Lift slope a0
+airfoil: NACA 0009,alpha_L0,0.0,deg,typed,Zero-lift angle
+airfoil: NACA 0009,Cm0,0.0,,typed,Cm0 (quarter chord)
+airfoil: NACA 0009,Cl_max,1.1,,typed,Cl_max
+airfoil: NACA 0009,tc,0.09,,typed,Thickness t/c
+airfoil: NACA 0009,x_tc,0.3,,typed,Max thickness at x/c
+airfoil: NACA 0009,Cd0,0.007,,typed,Cd0 (rotors)
+airfoil: NACA 0009,Cd1,0.0,1/rad,typed,Cd1 (rotors)
+airfoil: NACA 0009,Cd2,0.5,1/rad²,typed,Cd2 (rotors)
+airfoil: Small prop,kind,simple,,typed,Kind: simple (parameters) or table (polars)
+airfoil: Small prop,note,low-Reynolds-number propeller section (estimated 2026-12-29),,typed,Note
+airfoil: Small prop,a0,5.5,1/rad,typed,Lift slope a0
+airfoil: Small prop,alpha_L0,-4.0,deg,typed,Zero-lift angle
+airfoil: Small prop,Cm0,-0.08,,typed,Cm0 (quarter chord)
+airfoil: Small prop,Cl_max,1.1,,typed,Cl_max
+airfoil: Small prop,tc,0.08,,typed,Thickness t/c
+airfoil: Small prop,x_tc,0.3,,typed,Max thickness at x/c
+airfoil: Small prop,Cd0,0.03,,typed,Cd0 (rotors)
+airfoil: Small prop,Cd1,0.0,1/rad,typed,Cd1 (rotors)
+airfoil: Small prop,Cd2,1.0,1/rad²,typed,Cd2 (rotors)
+# Solvers
+solvers,scope,override,,typed,"Component choices: override, global, component"
+solvers,aero,lifting_line,,typed,Aerodynamics model
+solvers,overlay,no,,typed,Overlay every aerodynamics method in the plots
+solvers,weight,areal,,typed,"Weight model (buildup, areal)"
+solvers,rotor,bemt_tip,,typed,"Rotors, design mode model"
+solvers,inflow,drees,,typed,Rotor simulator inflow model
+solvers,wake,landgrebe,,typed,Rotor wake model
+solvers,downwash,datcom,,typed,"Tail downwash (aircraft build-up, stability)"
+solvers,fq_class,I,,typed,Flying qualities: aircraft class (MIL-F-8785C)
+solvers,fq_category,B,,typed,Flying qualities: flight phase category
+solvers,areal_surface,0.7,kg/m²,typed,"Areal density, surfaces (of the planform area)"
+solvers,areal_body,0.8,kg/m²,typed,"Areal density, bodies (of the wetted area)"
+solvers,fraction,no,,typed,Size the structure with the empty-weight fraction
+solvers,empty_fraction,0.6,,typed,Empty-weight fraction (empty / take-off mass)
+solvers,resolution.span_n,50,,typed,"Lifting line, semi-empirical: spanwise stations"
+solvers,resolution.vlm_span,20,,typed,Vortex lattice: spanwise panels per side
+solvers,resolution.vlm_chord,6,,typed,Vortex lattice: chordwise panels
+solvers,resolution.nll_n,40,,typed,Nonlinear lifting line: spanwise stations
+solvers,resolution.nll_iter,60,,typed,Nonlinear lifting line: Newton iterations per α
+solvers,resolution.blade_n,40,,typed,Rotor blades: radial stations
+solvers,resolution.psi_steps,72,,typed,Rotor simulator: azimuth steps per revolution
+"# Flight & analysis, mission, Design mode"
+flight,V,14.0,m/s,typed,Flight speed V
+flight,h,120.0,m,typed,Altitude h
+flight,alpha,"-4.0, 14.0, 1.0",deg,typed,"α sweep: from, to, step"
+rotor settings,trim,yes,,typed,Trim lift rotors to the weight
+rotor settings,climb,0.0,m/s,typed,Lift rotor climb speed
+rotor settings,theta_sweep,"0.0, 40.0, 2.0",deg,typed,"Collective sweep: from, to, step"
+rotor settings,simulate,lift,,typed,Rotor group run in the simulator (none = off)
+rotor settings,sim.V,15.0,m/s,typed,Simulator: speed V
+rotor settings,sim.alpha_s,-5.0,deg,typed,Simulator: shaft α
+rotor settings,sim.theta0,none,deg,typed,Simulator: θ0 (none = design)
+rotor settings,sim.theta1s,0.0,deg,typed,Simulator: θ1s
+rotor settings,sim.theta1c,0.0,deg,typed,Simulator: θ1c
+rotor settings,sim.gamma,8.0,,typed,Simulator: Lock number γ
+rotor settings,sim.nu_beta,1.0,,typed,Simulator: flap frequency ν_β
+wake,V,8.0,m/s,typed,Lift rotors: edgewise V
+wake,alpha_s,-3.0,deg,typed,Lift rotors: shaft α
+wake,turns,6.0,,typed,Wake length (turns)
+wake,dpsi,10.0,deg,typed,Wake age step
+wake,rc0_c,0.05,,typed,Initial core / tip chord
+wake,a1,0.0002,,typed,Core growth a1
+wake,interactions,yes,,typed,Airframe interactions
+mission,battery_mass,none,kg,typed,"Battery mass (none = point mass ""battery"")"
+mission,e_spec,148.0,Wh/kg,typed,Pack specific energy
+mission,reserve,0.2,,typed,Reserve at landing (0 to 1)
+mission,eta_motor,0.82,,typed,Motor efficiency
+mission,eta_esc,0.95,,typed,ESC efficiency
+mission,P_aux,10.0,W,typed,Avionics + payload power
+mission,f_extra,0.01,m²,typed,"Extra drag area (stopped rotors, gear)"
+mission,h0,0.0,m,typed,Start altitude
+mission,transition,hover,,typed,"Power in the transitions (hover, trim)"
+segment 1,kind,hover,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 1,name,Take-off hover,,typed,Name
+segment 1,h,none,m,typed,End altitude
+segment 1,V,none,m/s,typed,Speed
+segment 1,rate,none,m/s,typed,Rate
+segment 1,time,20.0,s,typed,Time
+segment 1,dist,none,km,typed,Distance
+segment 2,kind,vclimb,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 2,name,Vertical climb,,typed,Name
+segment 2,h,30.0,m,typed,End altitude
+segment 2,V,none,m/s,typed,Speed
+segment 2,rate,2.0,m/s,typed,Rate
+segment 2,time,none,s,typed,Time
+segment 2,dist,none,km,typed,Distance
+segment 3,kind,transition,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 3,name,Transition,,typed,Name
+segment 3,h,none,m,typed,End altitude
+segment 3,V,14.0,m/s,typed,Speed
+segment 3,rate,none,m/s,typed,Rate
+segment 3,time,10.0,s,typed,Time
+segment 3,dist,none,km,typed,Distance
+segment 4,kind,climb,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 4,name,Climb,,typed,Name
+segment 4,h,120.0,m,typed,End altitude
+segment 4,V,14.0,m/s,typed,Speed
+segment 4,rate,2.0,m/s,typed,Rate
+segment 4,time,none,s,typed,Time
+segment 4,dist,none,km,typed,Distance
+segment 5,kind,cruise,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 5,name,Cruise out,,typed,Name
+segment 5,h,none,m,typed,End altitude
+segment 5,V,14.0,m/s,typed,Speed
+segment 5,rate,none,m/s,typed,Rate
+segment 5,time,none,s,typed,Time
+segment 5,dist,10.0,km,typed,Distance
+segment 6,kind,loiter,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 6,name,Loiter,,typed,Name
+segment 6,h,none,m,typed,End altitude
+segment 6,V,14.0,m/s,typed,Speed
+segment 6,rate,none,m/s,typed,Rate
+segment 6,time,300.0,s,typed,Time
+segment 6,dist,none,km,typed,Distance
+segment 7,kind,cruise,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 7,name,Cruise back,,typed,Name
+segment 7,h,none,m,typed,End altitude
+segment 7,V,14.0,m/s,typed,Speed
+segment 7,rate,none,m/s,typed,Rate
+segment 7,time,none,s,typed,Time
+segment 7,dist,10.0,km,typed,Distance
+segment 8,kind,descent,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 8,name,Descent,,typed,Name
+segment 8,h,30.0,m,typed,End altitude
+segment 8,V,14.0,m/s,typed,Speed
+segment 8,rate,2.0,m/s,typed,Rate
+segment 8,time,none,s,typed,Time
+segment 8,dist,none,km,typed,Distance
+segment 9,kind,transition,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 9,name,Back-transition,,typed,Name
+segment 9,h,none,m,typed,End altitude
+segment 9,V,0.0,m/s,typed,Speed
+segment 9,rate,none,m/s,typed,Rate
+segment 9,time,10.0,s,typed,Time
+segment 9,dist,none,km,typed,Distance
+segment 10,kind,vdescent,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 10,name,Vertical descent,,typed,Name
+segment 10,h,0.0,m,typed,End altitude
+segment 10,V,none,m/s,typed,Speed
+segment 10,rate,1.0,m/s,typed,Rate
+segment 10,time,none,s,typed,Time
+segment 10,dist,none,km,typed,Distance
+segment 11,kind,hover,,typed,"Type (hover, vclimb, vdescent, transition, climb, cruise, loiter, descent)"
+segment 11,name,Landing hover,,typed,Name
+segment 11,h,none,m,typed,End altitude
+segment 11,V,none,m/s,typed,Speed
+segment 11,rate,none,m/s,typed,Rate
+segment 11,time,20.0,s,typed,Time
+segment 11,dist,none,km,typed,Distance
+stability,cg_from,none,,typed,CG sweep from (fraction of the MAC; none = automatic)
+stability,cg_to,none,,typed,CG sweep to (fraction of the MAC; none = automatic)
+stability,cg_n,21,,typed,CG positions in the sweep
+stability,V_from,none,m/s,typed,Speed sweep from (none = automatic)
+stability,V_to,none,m/s,typed,Speed sweep to (none = automatic)
+stability,V_n,12,,typed,Speeds in the sweep
+stability,H,none,m,typed,T3 altitude H (none = flight altitude)
+hover,controller,off,,typed,"Stabiliser (off, typed, suggested)"
+hover,K_phi,none,N m/rad,typed,"Typed gain: roll, per bank angle"
+hover,K_p,none,N m s/rad,typed,Typed gain: roll rate
+hover,K_theta,none,N m/rad,typed,"Typed gain: pitch, per pitch angle"
+hover,K_q,none,N m s/rad,typed,Typed gain: pitch rate
+hover,K_r,none,N m s/rad,typed,Typed gain: yaw rate
+hover,wn,4.0,rad/s,typed,Suggested gains: attitude frequency
+hover,zeta,0.7,,typed,Suggested gains: attitude damping ζ
+hover,tau_yaw,0.5,s,typed,Suggested gains: yaw time constant
+hover,download,no,,typed,Download of the wakes on the surfaces
+hover,Cd_down,2.0,,typed,Download: drag coefficient
+hover,sweeps,yes,,typed,Run the sweeps
+hover,cg_from,none,m,typed,Sweep: CG x from (none = automatic)
+hover,cg_to,none,m,typed,Sweep: CG x to (none = automatic)
+hover,cg_n,15,,typed,Sweep: CG x positions
+hover,z_from,none,m,typed,Sweep: CG z from (none = automatic)
+hover,z_to,none,m,typed,Sweep: CG z to (none = automatic)
+hover,z_n,11,,typed,Sweep: CG z positions
+hover,h_to,none,m,typed,Sweep: altitude up to (none = automatic)
+hover,h_n,6,,typed,Sweep: altitudes
+hover,climb_to,none,m/s,typed,Sweep: climb speed up to (none = automatic)
+hover,climb_n,6,,typed,Sweep: climb speeds
+forward,attitude,hold,,typed,"Pitch attitude in the transition (hold, level, power)"
+forward,alpha,6.0,deg,typed,Angle of attack held
+forward,control,blend,,typed,"Balanced by (blend, rotors, surfaces)"
+forward,V_stop,none,m/s,typed,Lift rotors stop at (none = auto)
+forward,V_0,none,m/s,typed,Blending starts at (none = auto)
+forward,V_1,none,m/s,typed,Blending ends at (none = auto)
+forward,V_to,none,m/s,typed,Highest speed (none = auto)
+forward,V_n,14,,typed,Number of speeds
+forward,wakes,no,,typed,Rotor wakes on the other parts
+forward,Cd_plate,2.0,,typed,Drag coefficient of a stalled surface
+forward,gains,speed,,typed,"Suggested stabiliser gains (speed, hover)"
+forward,sweeps,yes,,typed,Run the forward-flight sweeps
+forward,sweep_V,none,m/s,typed,Sweeps at the speed (none = auto)
+forward,cg_from,none,m,typed,Forward sweep: CG x from (none = automatic)
+forward,cg_to,none,m,typed,Forward sweep: CG x to (none = automatic)
+forward,cg_n,9,,typed,Forward sweep: CG x positions
+forward,h_to,none,m,typed,Forward sweep: altitude up to (none = automatic)
+forward,h_n,5,,typed,Forward sweep: altitudes
+forward,gamma_from,none,deg,typed,Forward sweep: flight path from (none = automatic)
+forward,gamma_to,none,deg,typed,Forward sweep: flight path to (none = automatic)
+forward,gamma_n,11,,typed,Forward sweep: flight paths
+forward,alpha_n,9,,typed,Forward sweep: angles of attack held
+forward,simulate,yes,,typed,Fly the transition in time
+forward,sim_V,none,m/s,typed,In time: up to (none = flight speed)
+forward,sim_accel,1.0,m/s²,typed,In time: acceleration
+forward,sim_hold,5.0,s,typed,In time: time at that speed
+performance,h,none,m,typed,"Speeds, climb, turns: altitude (none = flight altitude)"
+performance,h_runway,0.0,m,typed,Runway altitude
+performance,mu_roll,0.04,,typed,"Friction, rolling"
+performance,mu_brake,0.3,,typed,"Friction, braking"
+performance,h_obst,15.0,m,typed,Obstacle height
+performance,t_rotate,1.0,s,typed,Rotation before lift-off
+performance,t_free,1.0,s,typed,Roll before braking
+performance,V_app,1.3,,typed,Approach speed / stall speed
+performance,gamma_app,3.0,deg,typed,Approach angle
+performance,idle,0.0,,typed,Thrust while braking / static thrust
+performance,roc_service,0.5,m/s,typed,Climb left at the service ceiling
+performance,CL_to,none,,typed,Take-off CL_max (none = clean)
+performance,dCD_to,0.0,,typed,Take-off flaps: extra CD
+performance,CL_ldg,none,,typed,Landing CL_max (none = clean)
+performance,dCD_ldg,0.0,,typed,Landing flaps: extra CD
+performance,CL_ground,none,,typed,CL while rolling (none = at α = 0)
+performance,method,steps,,typed,"Ground runs in the results (steps, formula)"
+sizing,V_stall,none,m/s,typed,"Stall speed, at most (none = no requirement)"
+sizing,V_cruise,none,m/s,typed,Cruise speed (none = no requirement)
+sizing,h_cruise,0.0,m,typed,Cruise: altitude
+sizing,share_cruise,0.75,,typed,Cruise: share of the full thrust (0 to 1)
+sizing,V_max,none,m/s,typed,Maximum speed (none = no requirement)
+sizing,h_max,0.0,m,typed,Maximum speed: altitude
+sizing,s_to,none,m,typed,"Take-off distance, at most (none = no requirement)"
+sizing,to_kind,total,,typed,"Take-off distance counts (total, ground)"
+sizing,s_ldg,none,m,typed,"Landing distance, at most (none = no requirement)"
+sizing,ldg_kind,total,,typed,"Landing distance counts (total, ground)"
+sizing,roc,none,m/s,typed,Rate of climb (none = no requirement)
+sizing,h_roc,0.0,m,typed,Climb: altitude
+sizing,V_roc,none,m/s,typed,Climb: speed (none = best)
+sizing,ceiling,none,m,typed,Service ceiling (none = no requirement)
+sizing,n_turn,none,,typed,Sustained turn: load factor (none = no requirement)
+sizing,V_turn,none,m/s,typed,Turn: speed (none = cruise)
+sizing,h_turn,0.0,m,typed,Turn: altitude
+sizing,TW_hover,none,,typed,"Hover thrust to weight, at least (none = no requirement)"
+sizing,AR,none,,typed,Aspect ratio (none = as it is)
+sizing,taper,none,,typed,"Taper, tip / root (none = as it is)"
+sizing,sweep,none,deg,typed,Leading edge sweep (none = as it is)
+sizing,CD0,none,,typed,CD0 (none = from the polar)
+sizing,k,none,,typed,k in CD0 + k CL² (none = from the polar)
+sizing,CL_max,none,,typed,Clean CL_max (none = from the polar)
+sizing,eta_prop,none,,typed,Propeller efficiency (none = own propeller)
+sizing,drag_rule,size,,typed,"When the wing grows (size, constant)"
+sizing,basis,static,,typed,"T/W is the (static, own)"
+sizing,axis,TW,,typed,"Vertical axis (TW, PW)"
+sizing,WS_min,none,N/m²,typed,W/S from (none = auto)
+sizing,WS_max,none,N/m²,typed,W/S to (none = auto)
+sizing,WS,none,N/m²,typed,Chosen W/S (none = suggested)
+sizing,TW,none,,typed,Chosen T/W (none = lowest allowed)
+sizing,PW,none,W/N,typed,Chosen P/W (none = lowest allowed)
+resize,SM,none,,typed,Static margin (fraction of the MAC; none = as it is)
+resize,V_H,none,,typed,Horizontal tail volume ratio V_H (none = as it is)
+resize,V_V,none,,typed,Vertical tail volume ratio V_V (none = as it is)
+resize,arm,quarter,,typed,"Tail arms are measured from the (quarter, cg)"
+resize,margin_at,design,,typed,"The margin counts at the (design, cases)"
+resize,wing,chart,,typed,"Wing area (chart, keep)"
+resize,move,wing,,typed,"For the static margin (wing, mass, both)"
+resize,mass,battery,,typed,Point mass that is moved
+resize,htail,area,,typed,"For the horizontal tail volume (area, arm)"
+resize,vtail,area,,typed,"For the vertical tail volume (area, arm)"
+resize,gives,tails,,typed,"In a conflict, what gives way (tails, margin, share)"
+resize,conflict,off,,typed,"In a conflict, the program should (off, warn, stop)"
+resize,fuselage,keep,,typed,"The fuselage (keep, stretch)"
+resize,x_wing_min,none,m,typed,"Wing root, front limit x (none = automatic)"
+resize,x_wing_max,none,m,typed,"Wing root, rear limit x (none = automatic)"
+resize,x_tail_max,none,m,typed,"Tail roots, rear limit x (none = automatic)"
+resize,x_mass_min,none,m,typed,"Point mass, front limit x (none = automatic)"
+resize,x_mass_max,none,m,typed,"Point mass, rear limit x (none = automatic)"
+resize,payload,none,kg,typed,Payload (none = as it is)
+resize,battery,mission,,typed,"The battery is sized for (mission, range, endurance, keep)"
+resize,range,none,km,typed,Range of the whole flight
+resize,endurance,none,min,typed,Endurance of the whole flight
+resize,C_max,none,1/h,typed,Largest C-rate of the battery
+resize,propulsion,both,,typed,"Rotors that are resized (both, prop, none)"
+resize,prop_by,radius,,typed,"A propeller gets a (radius, rpm)"
+resize,lift_by,radius,,typed,"A lift rotor gets a (radius, rpm)"
+resize,rotor_mass,power,,typed,"Mass of a rotor with its motor (power, torque, specific, keep)"
+resize,W_per_kg,none,W/kg,typed,Its power per mass
+resize,rotor_rule,match,,typed,"Resized rotors should (match, grow)"
+resize,motors,no,,typed,Write the power the motors need into the rotor groups
+resize,motor_reserve,0.0,,typed,Power reserve of the motors (0.2 = 20 %)
+resize,R_prop_max,none,m,typed,"Propeller, largest radius (none = automatic)"
+resize,R_lift_max,none,m,typed,"Lift rotor, largest radius (none = automatic)"

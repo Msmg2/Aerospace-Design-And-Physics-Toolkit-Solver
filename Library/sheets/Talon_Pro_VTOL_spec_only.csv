@@ -1,0 +1,23 @@
+﻿part,parameter,value,unit,source,description
+"# Example: X-UAV Talon Pro (1.35 m V-tail foam plane) with the RC Hyderabad ""Plane plus VTOL extension"" kit (rchyderabad.com/plane-vtol-ready-diy-pack.html): two extension panels (span 1.8 m), two 500 mm carbon booms, four lift motors and a pusher."
+"# Published: span 1.35 m (1.8 m with the kit), length 828 mm, kit 400 g (the 1.35 m plane), MTOW 3-4 kg, CG 65 mm behind the wing root leading edge; Emax ECO II 2807 1300KV lift motors with 8 in three-blade props; Tarot 4008 330KV pusher with a 15 in prop; 6S 5000-10000 mAh. Not published, assumed here: the prop pitches 4.5 and 5.5 in, the payload 0.2 kg, the 6S 5000 mAh pack of the range, EPO foam."
+# Only the spec part: everything else is estimated when the sheet is read (Docs/Parameter_Sheet_Plan.md).
+spec,layout,quadplane,,spec,Layout: quadplane (lift rotors + propeller) or fixed_wing (needed)
+spec,span,1.8,m,spec,"Wing span, tip to tip (needed)"
+spec,length,828,mm,spec,"Fuselage length, nose to tail"
+spec,tail,v_tail,,spec,"Tail: conventional, t_tail, v_tail, inverted_v, twin_fin or none (blank: conventional)"
+spec,material,epo_foam,,spec,"Airframe material: epo_foam, epp_foam, balsa or composite (blank: epo_foam)"
+spec,payload_mass,0.2,kg,spec,Payload mass (blank: none)
+spec,mtow,3.5,kg,spec,"Maximum take-off mass, only compared with the estimate"
+spec,cg,65,mm,spec,CG behind the wing root leading edge (blank: 10 % static margin)
+spec,lift_count,4,,spec,"Lift rotors: 4, 6 or 8 (quadplane; blank: 4)"
+spec,lift_prop,8x4.5,in,spec,"Lift propeller diameter x pitch, e.g. 8x4.5"
+spec,lift_blades,3,,spec,Lift propeller blades (blank: 2)
+spec,lift_motor,2807 1300KV,,spec,"Lift motor stator size and KV, e.g. 2807 1300KV"
+spec,boom_length,500,mm,spec,"Length of a boom, front to rear lift rotor (blank: root chord + propeller)"
+spec,prop,15x5.5,in,spec,"Cruise propeller diameter x pitch, e.g. 15x5.5"
+spec,prop_blades,2,,spec,Cruise propeller blades (blank: 2)
+spec,prop_motor,4008 330KV,,spec,"Cruise motor stator size and KV, e.g. 4008 330KV"
+spec,pusher,yes,,spec,"Pusher propeller at the tail (blank: yes for a quadplane, no for a fixed wing)"
+spec,battery,6S 5000mAh,,spec,"Battery cells and capacity, e.g. 6S 5000mAh"
+spec,cruise_altitude,120,m,spec,Cruise altitude (blank: 120 m)

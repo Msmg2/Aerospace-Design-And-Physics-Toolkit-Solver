@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-23",
+ "note": "A record of the differences above 1 % printed by the first two versions of Stage 1; their full results were replaced by later runs. Only wings without camber.",
+ "versions": {
+  "1": "First version: spans 40 and 60 within 0.1\\,\\%, lift and loads from the surface",
+  "2": "Second version: lift from the wake, loads only where both lifts agree"
+ },
+ "values": [
+  {
+   "version": 1,
+   "case": "washout3",
+   "n": 10,
+   "m": 6,
+   "quantity": "Cm_ac",
+   "difference": -0.02063,
+   "cause": "Quarter panel not yet applied to the moment"
+  },
+  {
+   "version": 1,
+   "case": "washout3",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": -0.19333,
+   "cause": "Tip strip of VSPAERO"
+  },
+  {
+   "version": 1,
+   "case": "washout3",
+   "n": 20,
+   "m": 20,
+   "quantity": "Cm_ac",
+   "difference": -0.01221,
+   "cause": "Tip strip of VSPAERO"
+  },
+  {
+   "version": 1,
+   "case": "washin3",
+   "n": 10,
+   "m": 6,
+   "quantity": "Cm_ac",
+   "difference": 0.02063,
+   "cause": "Quarter panel not yet applied to the moment"
+  },
+  {
+   "version": 1,
+   "case": "washin3",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": -0.19333,
+   "cause": "Tip strip of VSPAERO"
+  },
+  {
+   "version": 1,
+   "case": "washin3",
+   "n": 20,
+   "m": 20,
+   "quantity": "Cm_ac",
+   "difference": 0.01221,
+   "cause": "Tip strip of VSPAERO"
+  },
+  {
+   "version": 1,
+   "case": "dihedral10",
+   "n": 10,
+   "m": 6,
+   "quantity": "strip",
+   "difference": 0.01651,
+   "cause": "Strip lift defined differently with dihedral"
+  },
+  {
+   "version": 1,
+   "case": "dihedral10",
+   "n": 10,
+   "m": 20,
+   "quantity": "strip",
+   "difference": 0.01576,
+   "cause": "Strip lift defined differently with dihedral"
+  },
+  {
+   "version": 1,
+   "case": "dihedral10",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": 0.01634,
+   "cause": "Strip lift defined differently with dihedral"
+  },
+  {
+   "version": 1,
+   "case": "all",
+   "n": 10,
+   "m": 6,
+   "quantity": "strip",
+   "difference": 0.01019,
+   "cause": "Strip lift defined differently with dihedral"
+  },
+  {
+   "version": 1,
+   "case": "all",
+   "n": 10,
+   "m": 20,
+   "quantity": "strip",
+   "difference": 0.01088,
+   "cause": "Strip lift defined differently with dihedral"
+  },
+  {
+   "version": 1,
+   "case": "all",
+   "n": 10,
+   "m": 20,
+   "quantity": "Cm_ac",
+   "difference": 0.01466,
+   "cause": "Quarter panel, and chordwise forces with dihedral"
+  },
+  {
+   "version": 1,
+   "case": "all",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": -0.1901,
+   "cause": "Tip strip of VSPAERO"
+  },
+  {
+   "version": 2,
+   "case": "washout3",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": -0.01929,
+   "cause": "Tip strip of VSPAERO, smaller"
+  },
+  {
+   "version": 2,
+   "case": "washin3",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": -0.01929,
+   "cause": "Tip strip of VSPAERO, smaller"
+  },
+  {
+   "version": 2,
+   "case": "mach05",
+   "n": 20,
+   "m": 20,
+   "quantity": "strip",
+   "difference": -0.01977,
+   "cause": "Two model sizes, both too small, that agreed by chance"
+  },
+  {
+   "version": 2,
+   "case": "all",
+   "n": 10,
+   "m": 6,
+   "quantity": "Cm_ac",
+   "difference": 0.02104,
+   "cause": "Moment of the chordwise forces with dihedral"
+  },
+  {
+   "version": 2,
+   "case": "all",
+   "n": 10,
+   "m": 20,
+   "quantity": "Cm_ac",
+   "difference": 0.02067,
+   "cause": "Moment of the chordwise forces with dihedral"
+  }
+ ],
+ "cambered_around_0": {
+  "note": "The four airfoils with camber on every wing, run at -2 and +2 deg instead of around their zero-lift angle: comparisons of the lift slope on the same panels, those above 1 %, and the largest difference.",
+  "compared": 240,
+  "above": 6,
+  "largest": 0.0131
+ }
+}

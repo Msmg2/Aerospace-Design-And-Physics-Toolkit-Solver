@@ -1,0 +1,1198 @@
+{
+ "stage": 7,
+ "title": "Keeping it",
+ "date": "2026-12-24",
+ "seconds": 52.59179472923279,
+ "settings": {
+  "limit": 0.01,
+  "hold": 0.0005
+ },
+ "groups": [
+  {
+   "stage": 1,
+   "name": "Wings, lift slope",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 360,
+   "inside": 360,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0007292976405691154,
+   "apart": 360,
+   "checks": [
+    {
+     "name": "Stage 1: Wings, lift slope, within 1 %",
+     "passed": true,
+     "detail": "360 values within 1 %"
+    },
+    {
+     "name": "Stage 1: Wings, lift slope, as in the report",
+     "passed": true,
+     "detail": "360 differences, half of them below 0.073 %"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "name": "Wings, lift slope of the strips, worst strip",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 257,
+   "inside": 220,
+   "known": 37,
+   "over": [],
+   "moved": [],
+   "typical": 0.0029373113437469733,
+   "apart": 257,
+   "checks": [
+    {
+     "name": "Stage 1: Wings, lift slope of the strips, worst strip, within 1 %",
+     "passed": true,
+     "detail": "220 values within 1 %, 37 known above it"
+    },
+    {
+     "name": "Stage 1: Wings, lift slope of the strips, worst strip, as in the report",
+     "passed": true,
+     "detail": "257 differences, half of them below 0.29 %"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "name": "Wings, lift at zero angle",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 18,
+   "inside": 18,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.004634367525618521,
+   "apart": 18,
+   "checks": [
+    {
+     "name": "Stage 1: Wings, lift at zero angle, within 1 %",
+     "passed": true,
+     "detail": "18 values within 1 %"
+    },
+    {
+     "name": "Stage 1: Wings, lift at zero angle, as in the report",
+     "passed": true,
+     "detail": "18 differences, half of them below 0.46 %"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "name": "Wings, aerodynamic centre",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 257,
+   "inside": 257,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0002910065714156751,
+   "apart": 257,
+   "checks": [
+    {
+     "name": "Stage 1: Wings, aerodynamic centre, within 1 %",
+     "passed": true,
+     "detail": "257 values within 1 %"
+    },
+    {
+     "name": "Stage 1: Wings, aerodynamic centre, as in the report",
+     "passed": true,
+     "detail": "257 differences, half of them below 0.029 %"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "name": "Wings, moment at zero lift",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 12,
+   "inside": 12,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0008104141222682802,
+   "apart": 12,
+   "checks": [
+    {
+     "name": "Stage 1: Wings, moment at zero lift, within 1 %",
+     "passed": true,
+     "detail": "12 values within 1 %"
+    },
+    {
+     "name": "Stage 1: Wings, moment at zero lift, as in the report",
+     "passed": true,
+     "detail": "12 differences, half of them below 0.081 %"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "name": "Cambered wings, lift and moment at zero angle",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 114,
+   "inside": 16,
+   "known": 98,
+   "over": [],
+   "moved": [],
+   "typical": 0.019761876474598594,
+   "apart": 114,
+   "checks": [
+    {
+     "name": "Stage 1: Cambered wings, lift and moment at zero angle, within 1 %",
+     "passed": true,
+     "detail": "16 values within 1 %, 98 known above it"
+    },
+    {
+     "name": "Stage 1: Cambered wings, lift and moment at zero angle, as in the report",
+     "passed": true,
+     "detail": "114 differences, half of them below 2 %"
+    }
+   ]
+  },
+  {
+   "stage": 1,
+   "name": "Wings, induced drag",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 1 of the Validation Report",
+   "unit": "%",
+   "n": 234,
+   "inside": 56,
+   "known": 178,
+   "over": [],
+   "moved": [],
+   "typical": 0.02141594290893878,
+   "apart": 234,
+   "checks": [
+    {
+     "name": "Stage 1: Wings, induced drag, as in the report",
+     "passed": true,
+     "detail": "234 differences, half of them below 2.1 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "Atmosphere and friction",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 50,
+   "inside": 50,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 1.2815999037298514e-05,
+   "apart": 44,
+   "checks": [
+    {
+     "name": "Stage 2: Atmosphere and friction, within 1 %",
+     "passed": true,
+     "detail": "50 values within 1 %"
+    },
+    {
+     "name": "Stage 2: Atmosphere and friction, as in the report",
+     "passed": true,
+     "detail": "50 differences, half of them below 0.0013 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "Areas, spans and wetted areas",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 43,
+   "inside": 42,
+   "known": 1,
+   "over": [],
+   "moved": [],
+   "typical": 1.7452571682095578e-08,
+   "apart": 34,
+   "checks": [
+    {
+     "name": "Stage 2: Areas, spans and wetted areas, within 1 %",
+     "passed": true,
+     "detail": "42 values within 1 %, 1 known above it"
+    },
+    {
+     "name": "Stage 2: Areas, spans and wetted areas, as in the report",
+     "passed": true,
+     "detail": "43 differences, half of them below 0.001 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "Parasite drag and form factor",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 31,
+   "inside": 31,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.00010745558764122868,
+   "apart": 31,
+   "checks": [
+    {
+     "name": "Stage 2: Parasite drag and form factor, within 1 %",
+     "passed": true,
+     "detail": "31 values within 1 %"
+    },
+    {
+     "name": "Stage 2: Parasite drag and form factor, as in the report",
+     "passed": true,
+     "detail": "31 differences, half of them below 0.011 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "Mass and CG of the skin",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 27,
+   "inside": 26,
+   "known": 1,
+   "over": [],
+   "moved": [],
+   "typical": 0.00012801647098324535,
+   "apart": 27,
+   "checks": [
+    {
+     "name": "Stage 2: Mass and CG of the skin, within 1 %",
+     "passed": true,
+     "detail": "26 values within 1 %, 1 known above it"
+    },
+    {
+     "name": "Stage 2: Mass and CG of the skin, as in the report",
+     "passed": true,
+     "detail": "27 differences, half of them below 0.013 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "Moments of inertia",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 28,
+   "inside": 25,
+   "known": 3,
+   "over": [],
+   "moved": [],
+   "typical": 0.00045286289057968286,
+   "apart": 28,
+   "checks": [
+    {
+     "name": "Stage 2: Moments of inertia, within 1 %",
+     "passed": true,
+     "detail": "25 values within 1 %, 3 known above it"
+    },
+    {
+     "name": "Stage 2: Moments of inertia, as in the report",
+     "passed": true,
+     "detail": "28 differences, half of them below 0.045 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "A whole aircraft: mass, CG, inertia",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 7,
+   "inside": 7,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0003932460354999585,
+   "apart": 7,
+   "checks": [
+    {
+     "name": "Stage 2: A whole aircraft: mass, CG, inertia, within 1 %",
+     "passed": true,
+     "detail": "7 values within 1 %"
+    },
+    {
+     "name": "Stage 2: A whole aircraft: mass, CG, inertia, as in the report",
+     "passed": true,
+     "detail": "7 differences, half of them below 0.039 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "The base wing with six airfoils",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 60,
+   "inside": 50,
+   "known": 10,
+   "over": [],
+   "moved": [],
+   "typical": 0.0004944272008349304,
+   "apart": 58,
+   "checks": [
+    {
+     "name": "Stage 2: The base wing with six airfoils, within 1 %",
+     "passed": true,
+     "detail": "50 values within 1 %, 10 known above it"
+    },
+    {
+     "name": "Stage 2: The base wing with six airfoils, as in the report",
+     "passed": true,
+     "detail": "60 differences, half of them below 0.049 %"
+    }
+   ]
+  },
+  {
+   "stage": 2,
+   "name": "Form factor against the mean of all formulas, partly laminar friction, overlapping parts",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 2 of the Validation Report",
+   "unit": "%",
+   "n": 18,
+   "inside": 4,
+   "known": 14,
+   "over": [],
+   "moved": [],
+   "typical": 0.03849724700717697,
+   "apart": 18,
+   "checks": [
+    {
+     "name": "Stage 2: Form factor against the mean of all formulas, partly laminar friction, overlapping parts, as in the report",
+     "passed": true,
+     "detail": "18 differences, half of them below 3.8 %"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Lift, pitch and pitch rate derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "%",
+   "n": 312,
+   "inside": 39,
+   "known": 273,
+   "over": [],
+   "moved": [],
+   "typical": 0.16927966986122434,
+   "apart": 312,
+   "checks": [
+    {
+     "name": "Stage 3: Lift, pitch and pitch rate derivatives, as in the report",
+     "passed": true,
+     "detail": "312 differences, half of them below 17 %"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Sideslip derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "%",
+   "n": 236,
+   "inside": 2,
+   "known": 234,
+   "over": [],
+   "moved": [],
+   "typical": 0.43891351886097335,
+   "apart": 236,
+   "checks": [
+    {
+     "name": "Stage 3: Sideslip derivatives, as in the report",
+     "passed": true,
+     "detail": "236 differences, half of them below 44 %"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Roll rate derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "%",
+   "n": 237,
+   "inside": 2,
+   "known": 235,
+   "over": [],
+   "moved": [],
+   "typical": 0.5903445954332875,
+   "apart": 237,
+   "checks": [
+    {
+     "name": "Stage 3: Roll rate derivatives, as in the report",
+     "passed": true,
+     "detail": "237 differences, half of them below 59 %"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Yaw rate derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "%",
+   "n": 235,
+   "inside": 14,
+   "known": 221,
+   "over": [],
+   "moved": [],
+   "typical": 0.13792375673840884,
+   "apart": 235,
+   "checks": [
+    {
+     "name": "Stage 3: Yaw rate derivatives, as in the report",
+     "passed": true,
+     "detail": "235 differences, half of them below 14 %"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Neutral point",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "% of the mean chord",
+   "n": 77,
+   "inside": 77,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0032156690158979817,
+   "apart": 77,
+   "checks": [
+    {
+     "name": "Stage 3: Neutral point, as in the report",
+     "passed": true,
+     "detail": "77 differences, half of them below 0.32 % of the mean chord"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Stability model with VSPAERO's loads typed in: the sums",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "%",
+   "n": 36,
+   "inside": 36,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0007622071393582619,
+   "apart": 36,
+   "checks": [
+    {
+     "name": "Stage 3: Stability model with VSPAERO's loads typed in: the sums, within 1 %",
+     "passed": true,
+     "detail": "36 values within 1 %"
+    },
+    {
+     "name": "Stage 3: Stability model with VSPAERO's loads typed in: the sums, as in the report",
+     "passed": true,
+     "detail": "36 differences, half of them below 0.076 %"
+    }
+   ]
+  },
+  {
+   "stage": 3,
+   "name": "Downwash at the tail",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 3 of the Validation Report",
+   "unit": "%",
+   "n": 9,
+   "inside": 0,
+   "known": 9,
+   "over": [],
+   "moved": [],
+   "typical": 0.032265461119707295,
+   "apart": 9,
+   "checks": [
+    {
+     "name": "Stage 3: Downwash at the tail, as in the report",
+     "passed": true,
+     "detail": "9 differences, half of them below 3.2 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Ailerons, derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "%",
+   "n": 152,
+   "inside": 5,
+   "known": 147,
+   "over": [],
+   "moved": [],
+   "typical": 0.07056757251149426,
+   "apart": 152,
+   "checks": [
+    {
+     "name": "Stage 4: Ailerons, derivatives, as in the report",
+     "passed": true,
+     "detail": "152 differences, half of them below 7.1 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Elevator, derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "%",
+   "n": 102,
+   "inside": 0,
+   "known": 102,
+   "over": [],
+   "moved": [],
+   "typical": 0.2812459566573092,
+   "apart": 102,
+   "checks": [
+    {
+     "name": "Stage 4: Elevator, derivatives, as in the report",
+     "passed": true,
+     "detail": "102 differences, half of them below 28 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Rudder, derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "%",
+   "n": 87,
+   "inside": 1,
+   "known": 86,
+   "over": [],
+   "moved": [],
+   "typical": 0.15623593035506866,
+   "apart": 87,
+   "checks": [
+    {
+     "name": "Stage 4: Rudder, derivatives, as in the report",
+     "passed": true,
+     "detail": "87 differences, half of them below 16 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Flaps over the whole span, derivatives",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "%",
+   "n": 24,
+   "inside": 0,
+   "known": 24,
+   "over": [],
+   "moved": [],
+   "typical": 0.19809646659450775,
+   "apart": 24,
+   "checks": [
+    {
+     "name": "Stage 4: Flaps over the whole span, derivatives, as in the report",
+     "passed": true,
+     "detail": "24 differences, half of them below 20 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Area of the controls",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "%",
+   "n": 208,
+   "inside": 172,
+   "known": 36,
+   "over": [],
+   "moved": [],
+   "typical": 0.004729741335198323,
+   "apart": 208,
+   "checks": [
+    {
+     "name": "Stage 4: Area of the controls, within 1 %",
+     "passed": true,
+     "detail": "172 values within 1 %, 36 known above it"
+    },
+    {
+     "name": "Stage 4: Area of the controls, as in the report",
+     "passed": true,
+     "detail": "208 differences, half of them below 0.47 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Stability model with VSPAERO's force on a control typed in: the sums",
+   "limited": true,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "%",
+   "n": 30,
+   "inside": 30,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 4.440892098500626e-16,
+   "apart": 28,
+   "checks": [
+    {
+     "name": "Stage 4: Stability model with VSPAERO's force on a control typed in: the sums, within 1 %",
+     "passed": true,
+     "detail": "30 values within 1 %"
+    },
+    {
+     "name": "Stage 4: Stability model with VSPAERO's force on a control typed in: the sums, as in the report",
+     "passed": true,
+     "detail": "30 differences, half of them below 0.001 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Charts against the printed page",
+   "limited": true,
+   "kind": "published",
+   "source": "Nelson (1998), Figs. 2.21, 3.11 and 3.12, measured on the page",
+   "unit": "%",
+   "n": 35,
+   "inside": 35,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.0016501650165017256,
+   "apart": 27,
+   "checks": [
+    {
+     "name": "Stage 4: Charts against the printed page, within 1 %",
+     "passed": true,
+     "detail": "35 values within 1 %"
+    },
+    {
+     "name": "Stage 4: Charts against the printed page, as in the report",
+     "passed": true,
+     "detail": "35 differences, half of them below 0.17 %"
+    }
+   ]
+  },
+  {
+   "stage": 4,
+   "name": "Elevator for level flight",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 4 of the Validation Report",
+   "unit": "deg",
+   "n": 18,
+   "inside": 0,
+   "known": 18,
+   "over": [],
+   "moved": [],
+   "typical": 2.3202760096553017,
+   "apart": 18,
+   "checks": [
+    {
+     "name": "Stage 4: Elevator for level flight, as in the report",
+     "passed": true,
+     "detail": "18 differences, half of them below 2.3 deg"
+    }
+   ]
+  },
+  {
+   "stage": 5,
+   "name": "Modes by a second calculation",
+   "limited": true,
+   "kind": "cross",
+   "source": "The full nonlinear equations of motion, linearised (Stage 5 of the Validation Report)",
+   "unit": "%",
+   "n": 48,
+   "inside": 48,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 5.523154195139854e-05,
+   "apart": 48,
+   "checks": [
+    {
+     "name": "Stage 5: Modes by a second calculation, within 1 %",
+     "passed": true,
+     "detail": "48 values within 1 %"
+    },
+    {
+     "name": "Stage 5: Modes by a second calculation, as in the report",
+     "passed": true,
+     "detail": "48 differences, half of them below 0.0055 %"
+    }
+   ]
+  },
+  {
+   "stage": 5,
+   "name": "Modes, control power, elevator per g",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 5 of the Validation Report",
+   "unit": "%",
+   "n": 386,
+   "inside": 15,
+   "known": 371,
+   "over": [],
+   "moved": [],
+   "typical": 0.14498901623466587,
+   "apart": 386,
+   "checks": [
+    {
+     "name": "Stage 5: Modes, control power, elevator per g, as in the report",
+     "passed": true,
+     "detail": "386 differences, half of them below 14 %"
+    }
+   ]
+  },
+  {
+   "stage": 5,
+   "name": "Static margin",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 5 of the Validation Report",
+   "unit": "% of the mean chord",
+   "n": 44,
+   "inside": 44,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.00537764332836638,
+   "apart": 44,
+   "checks": [
+    {
+     "name": "Stage 5: Static margin, as in the report",
+     "passed": true,
+     "detail": "44 differences, half of them below 0.54 % of the mean chord"
+    }
+   ]
+  },
+  {
+   "stage": 5,
+   "name": "Flying-quality levels",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 5 of the Validation Report",
+   "unit": "levels",
+   "n": 660,
+   "inside": 558,
+   "known": 102,
+   "over": [],
+   "moved": [],
+   "typical": 0.0,
+   "apart": 102,
+   "checks": [
+    {
+     "name": "Stage 5: Flying-quality levels, as in the report",
+     "passed": true,
+     "detail": "102 of 660 differ"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Propeller, thrust and power at the same pitch",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 6 of the Validation Report",
+   "unit": "%",
+   "n": 60,
+   "inside": 0,
+   "known": 60,
+   "over": [],
+   "moved": [],
+   "typical": 0.09331785013962068,
+   "apart": 60,
+   "checks": [
+    {
+     "name": "Stage 6: Propeller, thrust and power at the same pitch, as in the report",
+     "passed": true,
+     "detail": "60 differences, half of them below 9.3 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Propeller, power at the same thrust",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 6 of the Validation Report",
+   "unit": "%",
+   "n": 5,
+   "inside": 1,
+   "known": 4,
+   "over": [],
+   "moved": [],
+   "typical": 0.04158589371028376,
+   "apart": 5,
+   "checks": [
+    {
+     "name": "Stage 6: Propeller, power at the same thrust, as in the report",
+     "passed": true,
+     "detail": "5 differences, half of them below 4.2 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Propeller and rotors against turning blades",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 6 of the Validation Report",
+   "unit": "%",
+   "n": 10,
+   "inside": 0,
+   "known": 10,
+   "over": [],
+   "moved": [],
+   "typical": 0.0703117713008613,
+   "apart": 10,
+   "checks": [
+    {
+     "name": "Stage 6: Propeller and rotors against turning blades, as in the report",
+     "passed": true,
+     "detail": "10 differences, half of them below 7 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Blade element equations, 400 stations",
+   "limited": true,
+   "kind": "cross",
+   "source": "The same equations solved in another way (Stage 6 of the Validation Report)",
+   "unit": "%",
+   "n": 18,
+   "inside": 18,
+   "known": 0,
+   "over": [],
+   "moved": [],
+   "typical": 0.00032833079957722555,
+   "apart": 18,
+   "checks": [
+    {
+     "name": "Stage 6: Blade element equations, 400 stations, within 1 %",
+     "passed": true,
+     "detail": "18 values within 1 %"
+    },
+    {
+     "name": "Stage 6: Blade element equations, 400 stations, as in the report",
+     "passed": true,
+     "detail": "18 differences, half of them below 0.033 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Blade element equations, default of 40 stations",
+   "limited": true,
+   "kind": "cross",
+   "source": "The same equations solved in another way (Stage 6 of the Validation Report)",
+   "unit": "%",
+   "n": 18,
+   "inside": 10,
+   "known": 8,
+   "over": [],
+   "moved": [],
+   "typical": 0.00744399929069961,
+   "apart": 18,
+   "checks": [
+    {
+     "name": "Stage 6: Blade element equations, default of 40 stations, within 1 %",
+     "passed": true,
+     "detail": "10 values within 1 %, 8 known above it"
+    },
+    {
+     "name": "Stage 6: Blade element equations, default of 40 stations, as in the report",
+     "passed": true,
+     "detail": "18 differences, half of them below 0.74 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Very narrow blades",
+   "limited": true,
+   "kind": "cross",
+   "source": "A vortex lattice with its wake (Stage 6 of the Validation Report)",
+   "unit": "%",
+   "n": 8,
+   "inside": 7,
+   "known": 1,
+   "over": [],
+   "moved": [],
+   "typical": 0.007971830264823954,
+   "apart": 8,
+   "checks": [
+    {
+     "name": "Stage 6: Very narrow blades, within 1 %",
+     "passed": true,
+     "detail": "7 values within 1 %, 1 known above it"
+    },
+    {
+     "name": "Stage 6: Very narrow blades, as in the report",
+     "passed": true,
+     "detail": "8 differences, half of them below 0.8 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Thrust of a rotor measured in hover",
+   "limited": false,
+   "kind": "published",
+   "source": "Caradonna & Tung, NASA TM 81232 (1981), Figs. 3 to 5",
+   "unit": "%",
+   "n": 6,
+   "inside": 0,
+   "known": 6,
+   "over": [],
+   "moved": [],
+   "typical": 0.291444687645555,
+   "apart": 6,
+   "checks": [
+    {
+     "name": "Stage 6: Thrust of a rotor measured in hover, as in the report",
+     "passed": true,
+     "detail": "6 differences, half of them below 29 %"
+    }
+   ]
+  },
+  {
+   "stage": 6,
+   "name": "Thrust of the four rotor models",
+   "limited": false,
+   "kind": "cross",
+   "source": "VSPAERO (OpenVSP 3.57.1), Stage 6 of the Validation Report",
+   "unit": "%",
+   "n": 8,
+   "inside": 0,
+   "known": 8,
+   "over": [],
+   "moved": [],
+   "typical": 0.23683809502783282,
+   "apart": 8,
+   "checks": [
+    {
+     "name": "Stage 6: Thrust of the four rotor models, as in the report",
+     "passed": true,
+     "detail": "8 differences, half of them below 24 %"
+    }
+   ]
+  }
+ ],
+ "proof": [
+  {
+   "what": "The lattice forgets the Mach number",
+   "stage": 1,
+   "real": false,
+   "checks": 13,
+   "caught": [
+    "Stage 1: Wings, lift slope, within 1 %",
+    "Stage 1: Wings, lift slope, as in the report",
+    "Stage 1: Wings, lift slope of the strips, worst strip, within 1 %",
+    "Stage 1: Wings, lift slope of the strips, worst strip, as in the report",
+    "Stage 1: Wings, lift at zero angle, within 1 %",
+    "Stage 1: Wings, lift at zero angle, as in the report",
+    "Stage 1: Wings, aerodynamic centre, as in the report",
+    "Stage 1: Wings, moment at zero lift, within 1 %",
+    "Stage 1: Wings, moment at zero lift, as in the report",
+    "Stage 1: Cambered wings, lift and moment at zero angle, as in the report",
+    "Stage 1: Wings, induced drag, as in the report"
+   ]
+  },
+  {
+   "what": "The air is 2 % too dense",
+   "stage": 2,
+   "real": false,
+   "checks": 15,
+   "caught": [
+    "Stage 2: Atmosphere and friction, within 1 %",
+    "Stage 2: Atmosphere and friction, as in the report",
+    "Stage 2: Parasite drag and form factor, within 1 %",
+    "Stage 2: Parasite drag and form factor, as in the report",
+    "Stage 2: The base wing with six airfoils, as in the report"
+   ]
+  },
+  {
+   "what": "The friction forgets the Mach number",
+   "stage": 2,
+   "real": false,
+   "checks": 15,
+   "caught": [
+    "Stage 2: Atmosphere and friction, within 1 %",
+    "Stage 2: Atmosphere and friction, as in the report",
+    "Stage 2: Parasite drag and form factor, within 1 %",
+    "Stage 2: Parasite drag and form factor, as in the report"
+   ]
+  },
+  {
+   "what": "The wetted area of bodies is 2 % too large",
+   "stage": 2,
+   "real": false,
+   "checks": 15,
+   "caught": [
+    "Stage 2: Parasite drag and form factor, within 1 %",
+    "Stage 2: Parasite drag and form factor, as in the report",
+    "Stage 2: Form factor against the mean of all formulas, partly laminar friction, overlapping parts, as in the report"
+   ]
+  },
+  {
+   "what": "Roll and yaw inertia are exchanged",
+   "stage": 2,
+   "real": false,
+   "checks": 15,
+   "caught": [
+    "Stage 2: Moments of inertia, within 1 %",
+    "Stage 2: Moments of inertia, as in the report",
+    "Stage 2: A whole aircraft: mass, CG, inertia, within 1 %",
+    "Stage 2: A whole aircraft: mass, CG, inertia, as in the report",
+    "Stage 2: The base wing with six airfoils, within 1 %",
+    "Stage 2: The base wing with six airfoils, as in the report"
+   ]
+  },
+  {
+   "what": "The downwash is 10 % too small",
+   "stage": 3,
+   "real": false,
+   "checks": 8,
+   "caught": [
+    "Stage 3: Lift, pitch and pitch rate derivatives, as in the report",
+    "Stage 3: Sideslip derivatives, as in the report",
+    "Stage 3: Yaw rate derivatives, as in the report",
+    "Stage 3: Neutral point, as in the report",
+    "Stage 3: Downwash at the tail, as in the report"
+   ]
+  },
+  {
+   "what": "The roll damping is 1 % too large",
+   "stage": 3,
+   "real": false,
+   "checks": 8,
+   "caught": [
+    "Stage 3: Roll rate derivatives, as in the report"
+   ]
+  },
+  {
+   "what": "The fin counts 1 % too much",
+   "stage": 3,
+   "real": false,
+   "checks": 8,
+   "caught": [
+    "Stage 3: Sideslip derivatives, as in the report"
+   ]
+  },
+  {
+   "what": "The yaw of the ailerons is twice too large (STAB-6)",
+   "stage": 4,
+   "real": true,
+   "checks": 11,
+   "caught": [
+    "Stage 4: Ailerons, derivatives, as in the report",
+    "Stage 4: Charts against the printed page, within 1 %",
+    "Stage 4: Charts against the printed page, as in the report"
+   ]
+  },
+  {
+   "what": "The flap chart is read 3 % too low (STAB-7)",
+   "stage": 4,
+   "real": true,
+   "checks": 11,
+   "caught": [
+    "Stage 4: Ailerons, derivatives, as in the report",
+    "Stage 4: Elevator, derivatives, as in the report",
+    "Stage 4: Rudder, derivatives, as in the report",
+    "Stage 4: Flaps over the whole span, derivatives, as in the report",
+    "Stage 4: Charts against the printed page, within 1 %",
+    "Stage 4: Charts against the printed page, as in the report",
+    "Stage 4: Elevator for level flight, as in the report"
+   ]
+  },
+  {
+   "what": "The modes forget the product of inertia",
+   "stage": 5,
+   "real": false,
+   "checks": 5,
+   "caught": [
+    "Stage 5: Modes by a second calculation, as in the report",
+    "Stage 5: Modes, control power, elevator per g, as in the report"
+   ]
+  },
+  {
+   "what": "The tip loss counts every blade twice",
+   "stage": 6,
+   "real": false,
+   "checks": 11,
+   "caught": [
+    "Stage 6: Propeller, thrust and power at the same pitch, as in the report",
+    "Stage 6: Propeller, power at the same thrust, as in the report",
+    "Stage 6: Propeller and rotors against turning blades, as in the report",
+    "Stage 6: Blade element equations, 400 stations, within 1 %",
+    "Stage 6: Blade element equations, 400 stations, as in the report",
+    "Stage 6: Blade element equations, default of 40 stations, within 1 %",
+    "Stage 6: Blade element equations, default of 40 stations, as in the report",
+    "Stage 6: Very narrow blades, within 1 %",
+    "Stage 6: Very narrow blades, as in the report",
+    "Stage 6: Thrust of a rotor measured in hover, as in the report",
+    "Stage 6: Thrust of the four rotor models, as in the report"
+   ]
+  }
+ ]
+}

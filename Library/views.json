@@ -1,0 +1,36 @@
+{
+ "presets": {},
+ "last": {
+  "name": "Everything",
+  "view": {
+   "hidden": [
+    "tab:Multicopter"
+   ],
+   "plots": {
+    "Stability / Wing-borne / CG sweep": [
+     "Elevator to trim",
+     "Margins",
+     "Mode roots: decay or growth",
+     "Mode roots: frequency",
+     "Pitch and weathercock stiffness"
+    ],
+    "Stability / Transition / forward flight / Modes against speed": [
+     "Roll and yaw"
+    ]
+   },
+   "summary": "top",
+   "layout": {
+    "console": 0.72,
+    "summary": 0.2,
+    "column": 0.17,
+    "inputs_height": 0.58,
+    "inputs_width": 0.6,
+    "steps_width": 0.6
+   },
+   "look": "new",
+   "text": "normal",
+   "styles": {},
+   "shades": {}
+  }
+ }
+}
